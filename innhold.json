@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-11-27T14:00",
- "melding": "Gjennomgangen av reglene mot retningslinjen er ferdig. Byggingen har startet, med alvorlighet i fire trinn som første del.",
- "status": "Reglene for første antibiotikavalg er gått gjennom mot hele teksten i gjeldende retningslinje, og alle rettelser er besluttet. Byggingen skjer i seks trinn med kontroll mellom hvert. Første trinn, alvorlighet i fire trinn, er ferdig og kontrollert mot syntetiske data med kjent fasit. Ingen resultater foreligger.",
+ "oppdatert": "2026-11-28T15:40",
+ "melding": "Definisjonen av optimal behandling er strammet inn: nedtrapping til smalere oral behandling teller nå med.",
+ "status": "Byggingen av de nye reglene pågår trinn for trinn. Alvorlighet i fire trinn og reglene for aminoglykosid er på plass. I dag ble definisjonen av optimal behandling endret, slik at nedtrapping til smalere oral behandling teller med i hovedutfallet. Alt kontrolleres mot håndsatte eksempler og syntetiske data før det tas i bruk på reelle data. Ingen resultater foreligger.",
  "faser": [
   {
    "navn": "Godkjenninger",
@@ -16,12 +16,12 @@
   {
    "navn": "Definisjoner og regler",
    "status": "pagar",
-   "tekst": "Gjennomgangen mot full retningslinjetekst er ferdig; rettelsene bygges inn"
+   "tekst": "Optimal behandling er strammet inn for nedtrapping; reglene for første antibiotikavalg bygges inn trinn for trinn"
   },
   {
    "navn": "Analyseverktøy",
    "status": "pagar",
-   "tekst": "Bygges om i seks trinn; alvorlighet i fire trinn er på plass"
+   "tekst": "Tre av syv byggetrinn er ferdige og kontrollert; ett er påbegynt"
   },
   {
    "navn": "Testuttrekk",
@@ -107,6 +107,19 @@
   }
  ],
  "innlegg": [
+  {
+   "dato": "2026-11-28",
+   "tittel": "Nedtrapping teller nå i hovedutfallet",
+   "merke": "Regler",
+   "tekst": [
+    "Under byggingen kom det fram at reglene for optimal behandling hadde et hull. Ved gramnegative tarmbakterier i blodet, med utgangspunkt utenfor urinveiene, ble et tredjegenerasjons cefalosporin regnet som optimalt gjennom hele forløpet. Studien belønnet altså ikke at legen trappet ned. Det er ikke i tråd med målet om redusert bruk av bredspektrede midler.",
+    "Årsaken var en eldre regel som bygde på at retningslinjen ikke fremhever trimetoprim-sulfa. Det stemte ikke. I full tekst er midlet standard ved overgang til oral behandling for flere av de vanligste infeksjonene i buk og urinveier.",
+    "Den nye regelen skiller mellom når oral behandling godtas og når den kreves. Den godtas når resistenssvaret foreligger og pasienten er klinisk stabil. Den kreves først etter tre døgn med virkende behandling, når pasienten har lav NEWS2-skår, ikke har trengt blodtrykksstøttende medisiner de siste tre døgnene og ikke ligger på intensiv. Der retningslinjen angir hvor lenge behandlingen skal gis intravenøst, som ved gule stafylokokker i blodet, endokarditt og infeksjoner i bein og ledd, følges det.",
+    "Ciprofloksacin som oral behandling regnes bare som optimalt når det ikke fantes et smalere alternativ som virket og som pasienten tålte. Ved nedsatt nyrefunksjon brukes samme gråsone som for aminoglykosid, slik at pasienter med nyrefunksjon på grensen ikke vurderes ulikt fra dag til dag.",
+    "Endringen ble først bygget som en pilot og vist fram med eksempler fra de syntetiske dataene før den ble tatt inn. Underveis ble tre feil i piloten funnet og rettet. Den siste delen, om lengden på intravenøs behandling, er påbegynt og fullføres neste gang.",
+    "To mindre avklaringer kom også på plass: et blodprøvesvar regnes som kjent for legen først 30 minutter etter at det foreligger, og graviditet leses ikke lenger fra koder for avsluttet svangerskap."
+   ]
+  },
   {
    "dato": "2026-11-27",
    "tittel": "Gjennomgangen er ferdig, byggingen har startet",
