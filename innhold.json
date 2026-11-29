@@ -1,425 +1,438 @@
 {
- "oppdatert": "2026-11-28T15:40",
- "melding": "Definisjonen av optimal behandling er strammet inn: nedtrapping til smalere oral behandling teller nå med.",
- "status": "Byggingen av de nye reglene pågår trinn for trinn. Alvorlighet i fire trinn og reglene for aminoglykosid er på plass. I dag ble definisjonen av optimal behandling endret, slik at nedtrapping til smalere oral behandling teller med i hovedutfallet. Alt kontrolleres mot håndsatte eksempler og syntetiske data før det tas i bruk på reelle data. Ingen resultater foreligger.",
- "faser": [
-  {
-   "navn": "Godkjenninger",
-   "status": "ferdig",
-   "tekst": "REK, personvernvurdering og datatilgang"
-  },
-  {
-   "navn": "Kartlegging av laboratoriene",
-   "status": "ferdig",
-   "tekst": "Alle ti sykehus har svart"
-  },
-  {
-   "navn": "Definisjoner og regler",
-   "status": "pagar",
-   "tekst": "Optimal behandling er strammet inn for nedtrapping; reglene for første antibiotikavalg bygges inn trinn for trinn"
-  },
-  {
-   "navn": "Analyseverktøy",
-   "status": "pagar",
-   "tekst": "Tre av syv byggetrinn er ferdige og kontrollert; ett er påbegynt"
-  },
-  {
-   "navn": "Testuttrekk",
-   "status": "ferdig",
-   "tekst": "To testuttrekk kontrollert før det fulle uttrekket ble levert"
-  },
-  {
-   "navn": "Fullt uttrekk",
-   "status": "pagar",
-   "tekst": "Mottatt og kartlagt; første kjøring pågår i analyserommet"
-  },
-  {
-   "navn": "Analyse",
-   "status": "senere",
-   "tekst": "Tid til behandling og utfall"
-  },
-  {
-   "navn": "Publisering",
-   "status": "senere",
-   "tekst": "Artikkel og tilbakemelding til sykehusene"
-  }
- ],
- "steg": [
-  {
-   "gruppe": "pagar",
-   "tittel": "Ny prøving av valideringsverktøyet",
-   "hvem": "Prosjektleder",
-   "tekst": "Verktøyet viser nå det reglene bruker: alvorlighetsnivå, når kreatininsvarene forelå, og hva som var kjent før oppholdet. Det prøves på reelle data når første kjøring av analyseverktøyet er gjennomgått."
-  },
-  {
-   "gruppe": "bidra",
-   "tittel": "Faglig gjennomgang av reglene for optimal behandling",
-   "hvem": "Infeksjonsmedisiner eller klinisk mikrobiolog",
-   "tekst": "Regelfilene oversetter retningslinjen «Antibiotika i sykehus» til regler per agens, fokus, resistens, nyrefunksjon og allergi. De trenger et kritisk blikk fra noen som ikke har skrevet dem."
-  },
-  {
-   "gruppe": "bidra",
-   "tittel": "Kontrollere opplysningene om eget sykehus",
-   "hvem": "Kontaktperson ved hvert sykehus",
-   "tekst": "Åpningstider i laboratoriet, rutiner for varsling av positive blodkulturer og tilgang til infeksjonsmedisiner inngår som forklaringsvariabler. Tabellen bygger på kartleggingssvarene og bør leses gjennom lokalt."
-  },
-  {
-   "gruppe": "bidra",
-   "tittel": "Gjennomgå analyseskriptet mot protokollen",
-   "hvem": "Statistiker",
-   "tekst": "Skriptet i R er skrevet for Fine–Gray-modeller med sykehus som tilfeldig effekt og tid til virkende behandling som tidsavhengig eksponering i dødelighetsmodellen. R og pakkene er på plass i analyserommet, men skriptet er ikke kjørt på reelle data ennå."
-  },
-  {
-   "gruppe": "venter",
-   "tittel": "Tidligere versjoner av retningslinjen",
-   "hvem": "Helsedirektoratet",
-   "tekst": "Helsedirektoratet har ikke pålitelig versjonshistorikk for retningslinjen. Vi har sendt en prioritert liste over åtte anbefalinger der vi trenger teksten slik den sto før endringen, med pneumoni og endokarditt først."
-  },
-  {
-   "gruppe": "pagar",
-   "tittel": "Verktøy for klinisk validering",
-   "hvem": "Prosjektleder",
-   "tekst": "En pilot er laget og prøvd på syntetiske data. Vurdereren ser først pasienten og første behandling uten mikrobe og resistens, deretter hele forløpet, og krysser av for om hvert regime var virkende og optimalt. I første runde vises regelmotorens vurdering etterpå, slik at uenighet kan begrunnes. Sykehus og datoer vises ikke."
-  },
-  {
-   "gruppe": "senere",
-   "tittel": "Protokoll versjon 2.0",
-   "hvem": "Prosjektleder",
-   "tekst": "Definisjonsbeslutningene skrives inn i protokollen, og endringen meldes til REK der det kreves."
-  },
-  {
-   "gruppe": "pagar",
-   "tittel": "Første kjøring på det fulle uttrekket",
-   "hvem": "Prosjektleder",
-   "tekst": "Uttrekket er mottatt og strukturen kartlagt. Neste trinn er å kjøre analyseverktøyet på det og gå gjennom kjøreloggen. Vi venter ukjente navn på organismer og resistenskomponenter fra laboratoriene, og retter regelfilene etter det. Hovedanalysen kommer først når regelsettet er validert."
-  },
-  {
-   "gruppe": "venter",
-   "tittel": "Siste avklaring om legemiddeltabellen",
-   "hvem": "Helseplattformen",
-   "tekst": "Uttrekket henter legemidler etter ATC-kode. Vi har bedt om en kontroll av at infusjoner og andre tilberedninger uten slik kode ikke faller ut, siden tid til behandling regnes fra de første dosene."
-  },
-  {
-   "gruppe": "venter",
-   "tittel": "Informasjon til pasientene ved de andre foretakene",
-   "hvem": "St. Olavs hospital og Helse Nord-Trøndelag",
-   "tekst": "Helse Møre og Romsdal og Helse Nord-Trøndelag har publisert informasjonen på sine nettsider. St. Olavs hospital gjenstår."
-  }
- ],
- "innlegg": [
-  {
-   "dato": "2026-11-28",
-   "tittel": "Nedtrapping teller nå i hovedutfallet",
-   "merke": "Regler",
-   "tekst": [
-    "Under byggingen kom det fram at reglene for optimal behandling hadde et hull. Ved gramnegative tarmbakterier i blodet, med utgangspunkt utenfor urinveiene, ble et tredjegenerasjons cefalosporin regnet som optimalt gjennom hele forløpet. Studien belønnet altså ikke at legen trappet ned. Det er ikke i tråd med målet om redusert bruk av bredspektrede midler.",
-    "Årsaken var en eldre regel som bygde på at retningslinjen ikke fremhever trimetoprim-sulfa. Det stemte ikke. I full tekst er midlet standard ved overgang til oral behandling for flere av de vanligste infeksjonene i buk og urinveier.",
-    "Den nye regelen skiller mellom når oral behandling godtas og når den kreves. Den godtas når resistenssvaret foreligger og pasienten er klinisk stabil. Den kreves først etter tre døgn med virkende behandling, når pasienten har lav NEWS2-skår, ikke har trengt blodtrykksstøttende medisiner de siste tre døgnene og ikke ligger på intensiv. Der retningslinjen angir hvor lenge behandlingen skal gis intravenøst, som ved gule stafylokokker i blodet, endokarditt og infeksjoner i bein og ledd, følges det.",
-    "Ciprofloksacin som oral behandling regnes bare som optimalt når det ikke fantes et smalere alternativ som virket og som pasienten tålte. Ved nedsatt nyrefunksjon brukes samme gråsone som for aminoglykosid, slik at pasienter med nyrefunksjon på grensen ikke vurderes ulikt fra dag til dag.",
-    "Endringen ble først bygget som en pilot og vist fram med eksempler fra de syntetiske dataene før den ble tatt inn. Underveis ble tre feil i piloten funnet og rettet. Den siste delen, om lengden på intravenøs behandling, er påbegynt og fullføres neste gang.",
-    "To mindre avklaringer kom også på plass: et blodprøvesvar regnes som kjent for legen først 30 minutter etter at det foreligger, og graviditet leses ikke lenger fra koder for avsluttet svangerskap."
-   ]
-  },
-  {
-   "dato": "2026-11-27",
-   "tittel": "Gjennomgangen er ferdig, byggingen har startet",
-   "merke": "Regler",
-   "tekst": [
-    "Resten av funnene fra kontrollen mot retningslinjen er avklart, ett for ett. Flere diagnoser som tidligere lå samlet, får nå egne regler fordi retningslinjen har egne anbefalinger for dem: leverabscess, gastroenteritt, infeksjon ved brudd og implantater, og de fem vanligste infeksjonene i buken. Begrunnelsen er at legen som regel kan skille dem tidlig, selv om regimene ligner.",
-    "Noen regimer i retningslinjen forutsetter at mikroben er kjent, for eksempel ved toksisk sjokk. De regnes ikke som riktig første valg før mikroben faktisk er identifisert, men vurderes fra det tidspunktet. En diagnosekode for sjokk satt ved utskrivning teller heller ikke. Sirkulasjonssvikten må kunne gjenfinnes i målingene fra tiden da behandlingen ble valgt.",
-    "På ett punkt er studien bevisst strengere enn teksten: en pasient med sirkulasjonssvikt skal ikke ha aminoglykosid, heller ikke der retningslinjen nevner det i en anbefaling for sjokk. Slike valg står som uttrykkelige beslutninger og vil bli beskrevet i metoden.",
-    "Bittskader kunne ikke leses fra dataene før. Nå brukes diagnosekode der den finnes, og funn av noen få mikrober som er typiske for dyrebitt, som tegn på at det forelå et bitt.",
-    "Byggingen er delt i seks trinn, med kontroll mellom hvert. Første trinn er ferdig: alvorlighet i fire trinn, satt fra det som var kjent da behandlingen startet. Det er kontrollert mot håndsatte eksempler og mot syntetiske data med kjent fasit. De neste trinnene tar reglene for aminoglykosid, selve regelfilen, valideringsverktøyet og til slutt en uavhengig gjennomgang."
-   ]
-  },
-  {
-   "dato": "2026-11-26",
-   "tittel": "Reglene kontrollert mot hele retningslinjen",
-   "merke": "Regler",
-   "tekst": [
-    "Mens analyseverktøyet gikk på det fulle uttrekket, begynte vi på en oppsummering av klassifiseringsgrepene til infeksjonskollegiet. Allerede det første eksempelet viste en feil tolkning: vi hadde regnet alternative regimer uten oppgitt vilkår som like riktige som standardbehandlingen. Slik skal ikke retningslinjen leses. Alt som ikke er standardbehandling, forutsetter en grunn, og grunnene står under «Spesielle hensyn».",
-    "Det førte til en gjennomgang rad for rad, og deretter til en full kontroll av regelfilen mot hele gjeldende retningslinje som PDF. Kontrollen fant flere feil enn ventet, særlig i regimene ved penicillinallergi, der et av midlene i en kombinasjon manglet. Årsaken var at reglene opprinnelig ble lagt inn fra oppsummeringer av nettsidene og ikke fra full tekst. Kontrollen er nå gjort med skript som kan kjøres på nytt, også mot eldre utgaver.",
-    "Alvorlighetsvurderingen er lagt om til fire trinn som følger stigen fra ikke mistenkt sepsis, via mulig sepsis og sepsis, til sirkulasjonssvikt eller septisk sjokk. Trinnet settes fra det som var kjent da behandlingen startet. Det avgjør hvilke anbefalinger legen kunne velge fra: organkapittelet for de minst syke, sepsisanbefalingene for de sykere, og bare anbefalingen for septisk sjokk på øverste trinn.",
-    "Fokus for infeksjonen settes ved utskrivning og var ofte ukjent ved innkomst. Derfor godtas anbefalingen for sepsis med ukjent fokus ved første behandling uansett endelig fokus, så lenge pasienten var syk nok til å høre hjemme i en sepsisanbefaling. Etter at mikroben er identifisert, gjelder den ikke lenger.",
-    "Et prinsipp ble slått fast underveis: studien måler mot retningslinjen slik den gjaldt på tidspunktet, verken strengere eller mildere. Der vi velger noe annet, skal det stå som en uttrykkelig beslutning.",
-    "Ingen av rettelsene er bygget inn ennå. De er ført i beslutningsloggen og i en byggeliste, og resten av funnene avklares ett for ett før byggingen starter. Dokumentet til infeksjonskollegiet skrives om når reglene er på plass."
-   ]
-  },
-  {
-   "dato": "2026-11-25",
-   "tittel": "Det fulle uttrekket er mottatt",
-   "merke": "Data",
-   "tekst": [
-    "Helseplattformen har levert det fulle uttrekket til analyserommet, med et følgebrev som beskriver filene. Før noe ble kjørt, leste vi brevet opp mot verktøyene våre. Det lønte seg: flere filer hadde fått nye navn, og kartleggingsskriptet ville ha lest tre ulike filer som samme tabell uten å si fra.",
-    "Kartleggingen viser at uttrekket henger sammen. Alle opphold har laboratoriedata, og resistensbestemmelsene finner sin dyrkning. Diagnosene dekker nå hele pasientens historikk, ikke bare oppholdet. Det gir bedre grunnlag for komorbiditet, men krever at vi skiller tydelig mellom diagnoser satt på selve oppholdet og diagnoser fra andre kontakter.",
-    "Tre regler er besluttet på grunnlag av kartleggingen. Oppholdets diagnoser er de som er registrert på selve oppholdet. Medisinsk historikk uten dato regnes som kjent da behandlingen ble valgt, fordi legen får den presentert når pasienten tas imot. ESBL leses fortsatt fra resistens mot tredjegenerasjons cefalosporiner, siden laboratorienes egen ESBL-markering sjelden er fylt ut.",
-    "Beregningen av optimal behandling følger nå nyrefunksjon og sirkulasjon gjennom hele forløpet. En aminoglykosiddose regnes ikke som feil når den ble gitt før lav nyrefunksjon var kjent. Den regnes som ikke optimal når pasienten hadde fått vasopressor de siste 72 timene eller hadde lavt blodtrykk de siste 6 timene før dosen.",
-    "Verktøyet er prøvd på et syntetisk datasett i samme størrelse som det fulle uttrekket. Neste trinn er første kjøring på reelle data. Foreløpige tall deles ikke før regelsettet er validert."
-   ]
-  },
-  {
-   "dato": "2026-11-24",
-   "tittel": "Hva visste legen da behandlingen startet?",
-   "merke": "Regelsett",
-   "tekst": [
-    "Alle pasientene i studien har bakteriemi. Hittil har regelsettet derfor regnet alle som alvorlig syke, og godtatt de brede regimene i retningslinjens sepsiskapittel for alle. Det er en svakhet: legen som valgte behandling, visste ikke at blodkulturen kom til å bli positiv.",
-    "Alvorlighet vurderes nå ut fra tegn rundt prøvetaking, i tre nivåer. Nivå 0 er ingen tegn. Nivå 1 er minst ett av NEWS2 på 5 eller mer, systolisk blodtrykk under 90, laktat over 2, vasopressor, eller opphold på intensiv eller overvåkning innen 24 timer. Nivå 2 er vasopressor, eller NEWS2 på 7 eller mer sammen med lavt blodtrykk eller høy laktat. De samme nivåene brukes overalt der retningslinjen skiller på alvorlighet.",
-    "På nivå 0 gjelder retningslinjens organkapittel. På nivå 1 godtas både organkapittelet og sepsiskapittelet. På nivå 2 gjelder bare sepsiskapittelet. Mangler NEWS2 og de andre tegnene, godtas begge. Den gamle regelen, der bakteriemi alltid teller som alvorlig, beholdes som sensitivitetsanalyse.",
-    "Samme tankegang gjelder aminoglykosid. En dose regnes som avvik bare når grunnen til å la være var synlig på forhånd: en eGFR under 30 som var svart ut minst én time før dosen, kjent kronisk nyresvikt, eller tegn på sirkulasjonssvikt før dosen.",
-    "Der retningslinjen knytter et alternativ til en klinisk mistanke, for eksempel om anaerob infeksjon, bruker vi diagnosekoder som støtter mistanken, slik som sår eller lokalisasjon. Finnes ingen slik kode, sier vi ikke at valget var feil, bare at det ikke kan avgjøres.",
-    "En begrensning følger med og skal stå i manus: fokus leses av diagnosekoder satt ved utskrivning. Da behandlingen startet, kan fokus ha vært uklart."
-   ]
-  },
-  {
-   "dato": "2026-11-23",
-   "tittel": "Første behandling i seks grupper",
-   "merke": "Regelsett",
-   "tekst": [
-    "Behandlingen som gis før noe mikrobiologisk svar foreligger, ble tidligere vurdert som enten i tråd med retningslinjen eller ikke. Det skiller dårlig mellom et likeverdig alternativ og et valg uten grunnlag. Regelmotoren deler nå første behandling i seks grupper: standardregimet, alternativ som retningslinjen fører opp uten vilkår, alternativ der vilkåret er oppfylt, alternativ der vilkåret ikke er oppfylt, behandling som ikke står i retningslinjen, og tilfeller der dataene ikke gir grunnlag for å avgjøre det.",
-    "Et alternativ uten vilkår regnes som like riktig som standardregimet. «Når aminoglykosid bør unngås» er et vilkår, og det regnes som oppfylt ved eGFR under 30, ved eGFR 30–59 hos pasienter på 80 år eller mer, ved sjokk, etter organtransplantasjon og ved graviditet i andre eller tredje trimester. Nyretoksiske legemidler kan vi ikke se i dataene. Det føres som en kjent begrensning.",
-    "Regelmotoren vurderer hvert regime slik det ble gitt, og velger ikke ut det beste når behandlingen endres før første svar.",
-    "Valideringsverktøyet er endret etter første prøving. Om et middel virker mot mikroben, hentes nå rett fra resistensbestemmelsen, slik at vurdereren slipper å krysse av fra en tabell som står rett over. Vurdereren svarer bare der midlet ikke er resistensbestemt. Før mikroben er kjent, spørres det om behandlingen er i tråd med retningslinjen; etterpå spørres det om den er optimal. Regelmotorens begrunnelser er skrevet om til vanlig språk.",
-    "Nyrefunksjonen følges nå gjennom forløpet i en egen beregning ved siden av den gjeldende, der bare verdien ved prøvetaking brukes. Formålet er å se hvor mye en slik endring betyr før den eventuelt tas i bruk."
-   ]
-  },
-  {
-   "dato": "2026-11-22",
-   "tittel": "Klinisk validering i to runder",
-   "merke": "Validering",
-   "tekst": [
-    "Den opprinnelige planen var at to mikrobiologer skulle klassifisere et utvalg episoder blindet. Vi går i stedet for et panel på minst fire og helst åtte vurderere, både mikrobiologer og infeksjonsmedisinere, og deler arbeidet i to runder med ulikt formål.",
-    "Første runde skal forbedre regelsettet. Vurdereren gir sin egen vurdering først og får deretter se regelmotorens. Der de er uenige, begrunner vurdereren hvorfor. Andre runde skal måle det ferdige regelsettet på nye forløp, uten at regelmotorens vurdering vises. Noen av vurdererne deltar bare i andre runde, slik at vi kan se om regelmotoren stemmer like godt med kolleger som ikke har vært med på å justere den.",
-    "Vurderingen gjøres mot nasjonal retningslinje og resistenssvar. Dose vurderes ikke. Diagnosekodene settes ved utskrivning og viser ikke nødvendigvis hva som var kjent da behandlingen startet. Det beskrives som en svakhet i metoden.",
-    "Foreløpige resultater som sammenligner sykehus, vises ikke utenfor prosjektgruppen før regelsettet er validert."
-   ]
-  },
-  {
-   "dato": "2026-11-20",
-   "tittel": "ESBL defineres fra resistensbestemmelsen",
-   "merke": "Definisjoner",
-   "tekst": [
-    "Vi undersøkte om resultatet fra laboratorienes ESBL-konfirmasjonstest kunne hentes ut. Testene er ikke koblet til det enkelte isolatet, og rutinene for hvordan funnet gis ut, varierer mellom laboratoriene.",
-    "Studien definerer derfor ESBL ut fra resistensbestemmelsen: Enterobacterales utenom AmpC-artene som ikke er følsomme for tredjegenerasjons cefalosporiner. Regelen blir lik for alle sykehus, og det er viktigere i en studie som sammenligner sykehus enn at mekanismen er bekreftet i hvert tilfelle. Detaljene i regelen er et forslag som skal bekreftes.",
-    "Hoveddiagnosen for oppholdet hentes fra diagnosen som er satt på kontakten. Diagnosen som rapporteres til Norsk pasientregister, er ikke tilgjengelig i rapporteringsdatabasen ennå. Dette føres som en begrensning i metoden."
-   ]
-  },
-  {
-   "dato": "2026-11-19",
-   "tittel": "Hurtigtesten virker, og ESBL mangler i uttrekket",
-   "merke": "Testuttrekk",
-   "tekst": [
-    "Siste versjon av verktøyet er kjørt på testuttrekket. Hurtigtest fra positiv flaske teller nå som første identifikasjon når den påviser agenset på arts- eller slektsnivå, og tiden til første identifikasjon blir kortere der slike tester brukes.",
-    "Kjøringen viste to mangler. Regelfilen kjente ikke igjen alle resistenskomponentene laboratoriene bruker; de er nå lagt inn og kontrolleres med en egen test. Og ESBL kan ikke leses fra resistensbestemmelsen alene, fordi funnet gis i en egen konfirmasjonstest som ikke var med i uttrekket. Den er bestilt.",
-    "Tidspunktet for mottak i laboratoriet viste seg å ligge tett på prøvetakingen ved alle sykehus. Det sier derfor lite om transport og er tatt ut som forklaringsvariabel i analysene. Det vises fortsatt i beskrivelsen av flyten."
-   ]
-  },
-  {
-   "dato": "2026-11-18",
-   "tittel": "Mottak er ikke innsetting",
-   "merke": "Definisjoner",
-   "tekst": [
-    "Vi trodde at mottakstiden for blodkulturflasken var tidspunktet flasken ble satt inn i instrumentet. Laboratoriet ved St. Olavs hospital har avklart at det er en manuell registrering i mottak, før innsetting. Tidspunktet for innsetting finnes ikke som eget felt for alle laboratoriene.",
-    "Studien bruker derfor «mottak» for det det er. Tiden fra mottak til flaskesignal inneholder ventetid før innsetting og omtales ikke som tid til positivitet. Vi legger ikke inn beregnede tidspunkt. Tiden fra prøvetaking til flaskesignal, som hovedanalysene bygger på, er ikke berørt.",
-    "Korrespondansen med Helseplattformen og laboratoriene føres nå i en egen logg sammen med beslutningsloggen."
-   ]
-  },
-  {
-   "dato": "2026-11-18",
-   "tittel": "Informasjon til pasientene er publisert",
-   "merke": "Godkjenning",
-   "tekst": [
-    "Helse Møre og Romsdal har lagt ut informasjon om prosjektet til pasienter og pårørende. Teksten forklarer hva vi forsker på, hvilke opplysninger som brukes, og hvilke rettigheter den enkelte har.",
-    "St. Olavs hospital og Helse Nord-Trøndelag blir bedt om å legge ut den samme informasjonen."
-   ],
-   "lenke": {
-    "tekst": "Les informasjonen på helse-mr.no",
-    "url": "https://www.helse-mr.no/fag-og-forsking/forsking-og-innovasjon/forskingsaktivitet/antibiotika-blodbaneinfeksjoner/"
-   }
-  },
-  {
-   "dato": "2026-11-18",
-   "tittel": "Retningslinjen har endret seg i studieperioden",
-   "merke": "Definisjoner",
-   "tekst": [
-    "Et av endepunktene er om den første behandlingen fulgte retningslinjen «Antibiotika i sykehus». Retningslinjen er endret flere ganger siden 2022, og vi har bestemt at hver episode skal måles mot anbefalingen som gjaldt den dagen blodkulturen ble tatt.",
-    "Regelfilen har nå gyldighetsdatoer for hvert regime. Der den tidligere anbefalingen ikke er skaffet, blir episoden «ikke vurderbar» i stedet for å bli målt mot en anbefaling som ikke fantes da.",
-    "Helsedirektoratet har sendt retningslinjen slik den var før revisjonen. Den dekker bare ett kapittel i studieperioden. Vi har bedt om resten. Datoene i endringsloggen er kontrollert i en uavhengig gjennomgang."
-   ]
-  },
-  {
-   "dato": "2026-11-16",
-   "tittel": "Hurtigtesten har fått sin plass i modellen",
-   "merke": "Verktøy",
-   "tekst": [
-    "Noen laboratorier kjører et PCR-panel direkte fra den positive flasken. Navnene på panelets komponenter er nå med i uttrekket, så vi kan se hva panelet påviste.",
-    "Når panelet påviser en art eller slekt som også dyrkes, regnes det som første identifikasjon. Svar som bare angir en gruppe, for eksempel Enterobacterales, teller ikke. Resistensgener rapporteres, men vurderingen av behandlingen følger fortsatt resistensbestemmelsen.",
-    "Dette er lagt inn med en egen regelfil og er foreløpig et forslag som prosjektleder skal ta stilling til. Tid til identifikasjon ved dyrkning rapporteres for seg."
-   ]
-  },
-  {
-   "dato": "2026-11-16",
-   "tittel": "Andre testuttrekk: det meste er på plass",
-   "merke": "Data",
-   "tekst": [
-    "Det nye testuttrekket har med alle ti sykehus og laboratorieresultatene som manglet i det første. Kartleggingsskriptet og analyseverktøyet ble kjørt to ganger i analyserommet i løpet av dagen.",
-    "Tre mangler er meldt tilbake til Helseplattformen: kolonnene for start og slutt på ordinasjon er tomme, medikamenttabellen ser ut til å være kuttet ved et rundt antall rader, og hoveddiagnosen for det aktuelle oppholdet kan ikke skilles fra pasientens tidligere diagnoser.",
-    "Behandlingsresultatene tolkes ikke før medikamenttabellen er bekreftet komplett."
-   ]
-  },
-  {
-   "dato": "2026-11-16",
-   "tittel": "Strengere skjerming av tall som tas ut",
-   "merke": "Personvern",
-   "tekst": [
-    "Resultater som skal ut av analyserommet, legges nå i en egen mappe. Alt annet blir liggende i en mappe som ikke skal ut.",
-    "Den aggregerte filen skjulte små tall, men et skjult tall kunne i noen tilfeller regnes ut fra summen. Det er rettet: tall som kan avsløre et lite tall, skjules også, og sykehus med få episoder får ingen fordeling."
-   ]
-  },
-  {
-   "dato": "2026-11-16",
-   "tittel": "Reinnleggelse og overflytting er definert",
-   "merke": "Definisjoner",
-   "tekst": [
-    "Mange nye innleggelser kort tid etter utskrivning er i realiteten overflyttinger mellom sykehus. Uplanlagt reinnleggelse er nå definert som akutt innleggelse innen 30 dager som ikke er en overflytting.",
-    "Som overflytting regnes innleggelse fra en annen institusjon i spesialisthelsetjenesten, eller innleggelse ved et annet sykehus innen 24 timer etter utskrivning."
-   ]
-  },
-  {
-   "dato": "2026-11-13",
-   "tittel": "Strukturrapporten forklarer hva som manglet",
-   "merke": "Data",
-   "tekst": [
-    "Rapporten fra analyserommet avklarte flere ting vi har lurt på. Laboratorieresultatene manglet for flasker som inkuberes ved ett sykehus og dyrkes ved et annet, fordi dyrkningen da får et eget prøvenummer. Det er meldt til Helseplattformen.",
-    "Et blodkultursett har ingen egen nøkkel i dataene. Flaskene i et sett kjennes igjen på at de er tatt samtidig. Foreløpige svar er lagret som egne versjoner, så tid til første svar på identifikasjon og resistens kan måles slik vi har bestemt.",
-    "Analyseverktøyet er bygget om etter dette, og det er laget nye syntetiske data med samme oppbygning som de reelle tabellene."
-   ]
-  },
-  {
-   "dato": "2026-11-13",
-   "tittel": "Informasjon til pasientene er sendt til publisering",
-   "merke": "Godkjenning",
-   "tekst": [
-    "Prosjektet har fritak fra samtykke. Da skal pasientene kunne lese om prosjektet på helseforetakets nettsider: hva vi forsker på, hvilke opplysninger som brukes, hvor lenge de oppbevares og hvilke rettigheter de har. Teksten er skrevet for lesere uten fagbakgrunn og sendt til forskningsseksjonen."
-   ]
-  },
-  {
-   "dato": "2026-11-13",
-   "tittel": "R er satt opp i analyserommet",
-   "merke": "Verktøy",
-   "tekst": [
-    "R og RStudio er installert i analyserommet, med pakkene for overlevelsesanalyse, blandede modeller og imputasjon. Dermed kan analyseskriptet prøves på resultatfilene fra verktøyet."
-   ]
-  },
-  {
-   "dato": "2026-11-13",
-   "tittel": "Skript som kartlegger dataene uten å ta dem ut",
-   "merke": "Verktøy",
-   "tekst": [
-    "Vi har flere ganger endt i usikkerhet om hvordan tabellene i uttrekket faktisk er bygget opp. Nå er det laget et skript som kjøres i analyserommet og beskriver strukturen: hva et blodkultursett er i dataene, om foreløpige svar ligger i tabellene, hvilke tidspunkt som er registrert av instrument og hvilke av personale, og hvilke kontakter som mangler i hvilke tabeller.",
-    "Rapporten inneholder ingen ID-er, enkelttidspunkt eller enkeltrader. Før skriptet ble tatt i bruk, ble det gjennomgått av en uavhengig kontroll som plantet prøveverdier i testdata for å se om noe kunne lekke. Funnene ble rettet."
-   ]
-  },
-  {
-   "dato": "2026-11-12",
-   "tittel": "Testuttrekket viser hva som må rettes før fullt uttrekk",
-   "merke": "Data",
-   "tekst": [
-    "Kjøringen på testuttrekket viste at laboratorietabellene ikke var komplette, og at ett av sykehusene manglet helt. Helseplattformen har forklart hvordan identifikasjon og resistensbestemmelse kobles sammen per isolat, og et nytt testuttrekk er under planlegging.",
-    "Vi legger regelarbeidet til side en periode og konsentrerer oss om å forstå dataene."
-   ]
-  },
-  {
-   "dato": "2026-11-11",
-   "tittel": "Svartid måles til første svar",
-   "merke": "Definisjoner",
-   "tekst": [
-    "Tid til identifikasjon og tid til resistenssvar regnes til første svar som er tilgjengelig for klinikeren, ikke til endelig svar. Det er første svar som kan endre behandlingen.",
-    "Samme dag ble det tatt stilling til hvordan sju resistenskomponenter skal tolkes, blant annet screeningtester som bare gjelder enkelte arter."
-   ]
-  },
-  {
-   "dato": "2026-11-10",
-   "tittel": "Analyseverktøyet kjørt i analyserommet for første gang",
-   "merke": "Verktøy",
-   "tekst": [
-    "Verktøyet leser uttrekksfilene, bygger episoder, vurderer behandlingen mot reglene og lager en resultatfil. Det kjører i nettleseren på maskinen i analyserommet og trenger ingen installasjon.",
-    "Svarene fra kartleggingen av laboratoriene er lagt inn som forklaringsvariabler. Prøvetakingstidspunktet er tidsorigo i alle modeller, i tråd med protokollen."
-   ]
-  },
-  {
-   "dato": "2026-11-09",
-   "tittel": "Utvikling på syntetiske data",
-   "merke": "Verktøy",
-   "tekst": [
-    "For å kunne utvikle utenfor analyserommet er det laget et syntetisk datasett med samme kolonner som uttrekket. Fordelingen av agens og resistens følger norske overvåkingsdata, slik at de vanligste forløpene er dekket."
-   ]
-  },
-  {
-   "dato": "2026-10-22",
-   "tittel": "Definisjonene er besluttet",
-   "merke": "Definisjoner",
-   "tekst": [
-    "Tolv definisjoner er fastsatt: tidsorigo, episode, forurensning, virkende behandling, optimal behandling, endepunkter og statistisk modell.",
-    "Tidsorigo er prøvetakingstidspunktet for første blodkultursett. Virkende behandling er første gitte dose av et middel agens er følsomt for. Optimal behandling er det smaleste regimet retningslinjen anbefaler, gitt fokus, agens, resistens, nyrefunksjon og allergi."
-   ]
-  },
-  {
-   "dato": "2026-10-15",
-   "datotekst": "Oktober 2026",
-   "tittel": "Første testuttrekk gjennomgått",
-   "merke": "Data",
-   "tekst": [
-    "Helseplattformen leverte et testuttrekk. Tabellene er gjennomgått kolonne for kolonne og beskrevet i et eget dokument, med en liste over spørsmål som måtte avklares."
-   ]
-  },
-  {
-   "dato": "2026-09-01",
-   "datotekst": "Sommer og høst 2026",
-   "tittel": "Alle ti sykehus har svart på kartleggingen",
-   "merke": "Kartlegging",
-   "tekst": [
-    "Sykehusene har beskrevet hvordan blodkulturer håndteres: hvor flaskene inkuberes, åpningstider, transport, metoder for hurtig identifikasjon og resistensbestemmelse, og hvordan positive funn varsles.",
-    "Svarene brukes til å undersøke om forskjeller i laboratoriehåndtering henger sammen med tid til virkende behandling."
-   ]
-  },
-  {
-   "dato": "2026-05-19",
-   "tittel": "Prosjektet er godkjent av REK",
-   "merke": "Godkjenning",
-   "tekst": [
-    "Regional komité for medisinsk og helsefaglig forskningsetikk har godkjent prosjektet med vilkår (søknad 981558). Godkjenningen gir fritak fra samtykkekravet. Opplysningene behandles pseudonymisert i Helsedatasenterets analyserom."
-   ]
-  }
- ],
- "om": {
-  "tittel": "Tid til virkende og optimal antibiotikabehandling ved blodbaneinfeksjoner",
-  "avsnitt": [
-   "Pasienter med bakterier i blodet trenger raskt et antibiotikum som virker. Like viktig er det å gå over til det smaleste midlet som gjør jobben, så snart laboratoriet har svar. Prosjektet måler hvor lang tid dette tar ved sykehusene i Helse Midt-Norge.",
-   "Vi undersøker om tiden varierer mellom sykehus, om forskjeller i laboratoriets håndtering og tilgang til infeksjonsmedisinsk kompetanse forklarer variasjonen, og om den har betydning for dødelighet, liggetid og reinnleggelser.",
-   "Studien er retrospektiv og bruker strukturerte opplysninger fra Helseplattformen. Ti sykehus inngår."
+  "oppdatert": "2026-11-29T15:10",
+  "melding": "Nytt mål: hvor raskt behandlingen rettes når prøvesvaret viser at den ikke virker.",
+  "status": "Byggingen av de nye reglene pågår trinn for trinn. Reglene for optimal behandling og nedtrapping er ferdige, og to nye mål for korrigering etter prøvesvar er på plass. Alvorlighetstrinnene i vurderingen av første antibiotikavalg er bygget som pilot og venter på gjennomgang. Alt kontrolleres mot håndsatte eksempler og syntetiske data før det tas i bruk på reelle data. Ingen resultater foreligger.",
+  "faser": [
+    {
+      "navn": "Godkjenninger",
+      "status": "ferdig",
+      "tekst": "REK, personvernvurdering og datatilgang"
+    },
+    {
+      "navn": "Kartlegging av laboratoriene",
+      "status": "ferdig",
+      "tekst": "Alle ti sykehus har svart"
+    },
+    {
+      "navn": "Definisjoner og regler",
+      "status": "pagar",
+      "tekst": "Optimal behandling og nedtrapping er ferdig definert; reglene for første antibiotikavalg per alvorlighetstrinn er til gjennomgang"
+    },
+    {
+      "navn": "Analyseverktøy",
+      "status": "pagar",
+      "tekst": "Fem byggetrinn er ferdige og kontrollert; ett er bygget som pilot og venter på godkjenning"
+    },
+    {
+      "navn": "Testuttrekk",
+      "status": "ferdig",
+      "tekst": "To testuttrekk kontrollert før det fulle uttrekket ble levert"
+    },
+    {
+      "navn": "Fullt uttrekk",
+      "status": "pagar",
+      "tekst": "Mottatt og kartlagt; første kjøring pågår i analyserommet"
+    },
+    {
+      "navn": "Analyse",
+      "status": "senere",
+      "tekst": "Tid til behandling og utfall"
+    },
+    {
+      "navn": "Publisering",
+      "status": "senere",
+      "tekst": "Artikkel og tilbakemelding til sykehusene"
+    }
   ],
-  "fakta": [
-   [
-    "Prosjektleder",
-    "Einar Nilsen, Helse Møre og Romsdal"
-   ],
-   [
-    "Forskningsansvarlig",
-    "Helse Møre og Romsdal HF"
-   ],
-   [
-    "Godkjenning",
-    "REK midt, søknad 981558, 19. mai 2026"
-   ],
-   [
-    "Datakilde",
-    "Helseplattformen"
-   ],
-   [
-    "Analyse",
-    "Helsedatasenterets analyserom"
-   ]
+  "steg": [
+    {
+      "gruppe": "pagar",
+      "tittel": "Ny prøving av valideringsverktøyet",
+      "hvem": "Prosjektleder",
+      "tekst": "Verktøyet viser nå det reglene bruker: alvorlighetsnivå, når kreatininsvarene forelå, og hva som var kjent før oppholdet. Det prøves på reelle data når første kjøring av analyseverktøyet er gjennomgått."
+    },
+    {
+      "gruppe": "bidra",
+      "tittel": "Faglig gjennomgang av reglene for optimal behandling",
+      "hvem": "Infeksjonsmedisiner eller klinisk mikrobiolog",
+      "tekst": "Regelfilene oversetter retningslinjen «Antibiotika i sykehus» til regler per agens, fokus, resistens, nyrefunksjon og allergi. De trenger et kritisk blikk fra noen som ikke har skrevet dem."
+    },
+    {
+      "gruppe": "bidra",
+      "tittel": "Kontrollere opplysningene om eget sykehus",
+      "hvem": "Kontaktperson ved hvert sykehus",
+      "tekst": "Åpningstider i laboratoriet, rutiner for varsling av positive blodkulturer og tilgang til infeksjonsmedisiner inngår som forklaringsvariabler. Tabellen bygger på kartleggingssvarene og bør leses gjennom lokalt."
+    },
+    {
+      "gruppe": "bidra",
+      "tittel": "Gjennomgå analyseskriptet mot protokollen",
+      "hvem": "Statistiker",
+      "tekst": "Skriptet i R er skrevet for Fine–Gray-modeller med sykehus som tilfeldig effekt og tid til virkende behandling som tidsavhengig eksponering i dødelighetsmodellen. R og pakkene er på plass i analyserommet, men skriptet er ikke kjørt på reelle data ennå."
+    },
+    {
+      "gruppe": "venter",
+      "tittel": "Tidligere versjoner av retningslinjen",
+      "hvem": "Helsedirektoratet",
+      "tekst": "Helsedirektoratet har ikke pålitelig versjonshistorikk for retningslinjen. Vi har sendt en prioritert liste over åtte anbefalinger der vi trenger teksten slik den sto før endringen, med pneumoni og endokarditt først."
+    },
+    {
+      "gruppe": "pagar",
+      "tittel": "Verktøy for klinisk validering",
+      "hvem": "Prosjektleder",
+      "tekst": "En pilot er laget og prøvd på syntetiske data. Vurdereren ser først pasienten og første behandling uten mikrobe og resistens, deretter hele forløpet, og krysser av for om hvert regime var virkende og optimalt. I første runde vises regelmotorens vurdering etterpå, slik at uenighet kan begrunnes. Sykehus og datoer vises ikke."
+    },
+    {
+      "gruppe": "senere",
+      "tittel": "Protokoll versjon 2.0",
+      "hvem": "Prosjektleder",
+      "tekst": "Definisjonsbeslutningene skrives inn i protokollen, og endringen meldes til REK der det kreves."
+    },
+    {
+      "gruppe": "pagar",
+      "tittel": "Første kjøring på det fulle uttrekket",
+      "hvem": "Prosjektleder",
+      "tekst": "Uttrekket er mottatt og strukturen kartlagt. Neste trinn er å kjøre analyseverktøyet på det og gå gjennom kjøreloggen. Vi venter ukjente navn på organismer og resistenskomponenter fra laboratoriene, og retter regelfilene etter det. Hovedanalysen kommer først når regelsettet er validert."
+    },
+    {
+      "gruppe": "venter",
+      "tittel": "Siste avklaring om legemiddeltabellen",
+      "hvem": "Helseplattformen",
+      "tekst": "Uttrekket henter legemidler etter ATC-kode. Vi har bedt om en kontroll av at infusjoner og andre tilberedninger uten slik kode ikke faller ut, siden tid til behandling regnes fra de første dosene."
+    },
+    {
+      "gruppe": "venter",
+      "tittel": "Informasjon til pasientene ved de andre foretakene",
+      "hvem": "St. Olavs hospital og Helse Nord-Trøndelag",
+      "tekst": "Helse Møre og Romsdal og Helse Nord-Trøndelag har publisert informasjonen på sine nettsider. St. Olavs hospital gjenstår."
+    }
   ],
-  "personvern": "Denne siden inneholder ingen pasientopplysninger og ingen resultater. Alle data behandles i et sikkert analyserom, og bare tall på gruppenivå tas ut."
- }
+  "innlegg": [
+    {
+      "dato": "2026-11-29",
+      "tittel": "Hvor raskt rettes behandlingen når svaret kommer?",
+      "merke": "Regler",
+      "tekst": [
+        "Studien får to nye mål. Det første gjelder pasienter som står på en behandling som ikke virker når laboratoriet melder hvilken bakterie det er, eller hva den er følsom for. Hvor lang tid går det før behandlingen er rettet til en som virker? Det andre målet er hvor raskt behandlingen ble optimal etter at både bakterie og resistens var kjent.",
+        "Begge målene handler om det samme leddet i kjeden: fra laboratoriet har svaret til pasienten får nytte av det. De blir et viktig sammenligningspunkt mellom sykehusene, ved siden av tiden fra prøvetaking.",
+        "Reglene for overgang til tabletter ble også justert. Tidligere ble det avgjort i det kuren startet om den kunne regnes som optimal. En kur som startet for tidlig, for eksempel før resistenssvaret forelå, ble da aldri godkjent. Nå vurderes behandlingen time for time. En kur som startet for tidlig, teller fra det tidspunktet vilkårene er oppfylt, og timene før regnes som ikke optimale.",
+        "Bekymringen var at et for tidlig bytte kan gi følgefeil, særlig ved kompliserte infeksjoner. Det bygges ikke inn i definisjonen. I stedet merkes forløpene der byttet kom for tidlig, slik at vi kan undersøke om det henger sammen med dårligere utfall.",
+        "En avklaring til: når det ikke er målt NEWS2 det siste døgnet, tolkes det som at pasienten var så frisk at måling ikke var nødvendig.",
+        "Til slutt ble alvorlighetstrinnene bygget inn i vurderingen av det første antibiotikavalget, som en pilot. Hvert regime måles nå mot den anbefalingen som gjaldt for hvor syk pasienten var da regimet startet, og bredspektrede alternativer uten aminoglykosid krever en grunn. Piloten gjennomgås før den tas inn. Én rettelse er allerede gjort: ved infeksjon i sentralnervesystemet gjelder ikke den generelle sepsisanbefalingen."
+      ]
+    },
+    {
+      "dato": "2026-11-28",
+      "tittel": "Nedtrapping teller nå i hovedutfallet",
+      "merke": "Regler",
+      "tekst": [
+        "Under byggingen kom det fram at reglene for optimal behandling hadde et hull. Ved gramnegative tarmbakterier i blodet, med utgangspunkt utenfor urinveiene, ble et tredjegenerasjons cefalosporin regnet som optimalt gjennom hele forløpet. Studien belønnet altså ikke at legen trappet ned. Det er ikke i tråd med målet om redusert bruk av bredspektrede midler.",
+        "Årsaken var en eldre regel som bygde på at retningslinjen ikke fremhever trimetoprim-sulfa. Det stemte ikke. I full tekst er midlet standard ved overgang til oral behandling for flere av de vanligste infeksjonene i buk og urinveier.",
+        "Den nye regelen skiller mellom når oral behandling godtas og når den kreves. Den godtas når resistenssvaret foreligger og pasienten er klinisk stabil. Den kreves først etter tre døgn med virkende behandling, når pasienten har lav NEWS2-skår, ikke har trengt blodtrykksstøttende medisiner de siste tre døgnene og ikke ligger på intensiv. Der retningslinjen angir hvor lenge behandlingen skal gis intravenøst, som ved gule stafylokokker i blodet, endokarditt og infeksjoner i bein og ledd, følges det.",
+        "Ciprofloksacin som oral behandling regnes bare som optimalt når det ikke fantes et smalere alternativ som virket og som pasienten tålte. Ved nedsatt nyrefunksjon brukes samme gråsone som for aminoglykosid, slik at pasienter med nyrefunksjon på grensen ikke vurderes ulikt fra dag til dag.",
+        "Endringen ble først bygget som en pilot og vist fram med eksempler fra de syntetiske dataene før den ble tatt inn. Underveis ble tre feil i piloten funnet og rettet. Den siste delen, om lengden på intravenøs behandling, er påbegynt og fullføres neste gang.",
+        "To mindre avklaringer kom også på plass: et blodprøvesvar regnes som kjent for legen først 30 minutter etter at det foreligger, og graviditet leses ikke lenger fra koder for avsluttet svangerskap."
+      ]
+    },
+    {
+      "dato": "2026-11-27",
+      "tittel": "Gjennomgangen er ferdig, byggingen har startet",
+      "merke": "Regler",
+      "tekst": [
+        "Resten av funnene fra kontrollen mot retningslinjen er avklart, ett for ett. Flere diagnoser som tidligere lå samlet, får nå egne regler fordi retningslinjen har egne anbefalinger for dem: leverabscess, gastroenteritt, infeksjon ved brudd og implantater, og de fem vanligste infeksjonene i buken. Begrunnelsen er at legen som regel kan skille dem tidlig, selv om regimene ligner.",
+        "Noen regimer i retningslinjen forutsetter at mikroben er kjent, for eksempel ved toksisk sjokk. De regnes ikke som riktig første valg før mikroben faktisk er identifisert, men vurderes fra det tidspunktet. En diagnosekode for sjokk satt ved utskrivning teller heller ikke. Sirkulasjonssvikten må kunne gjenfinnes i målingene fra tiden da behandlingen ble valgt.",
+        "På ett punkt er studien bevisst strengere enn teksten: en pasient med sirkulasjonssvikt skal ikke ha aminoglykosid, heller ikke der retningslinjen nevner det i en anbefaling for sjokk. Slike valg står som uttrykkelige beslutninger og vil bli beskrevet i metoden.",
+        "Bittskader kunne ikke leses fra dataene før. Nå brukes diagnosekode der den finnes, og funn av noen få mikrober som er typiske for dyrebitt, som tegn på at det forelå et bitt.",
+        "Byggingen er delt i seks trinn, med kontroll mellom hvert. Første trinn er ferdig: alvorlighet i fire trinn, satt fra det som var kjent da behandlingen startet. Det er kontrollert mot håndsatte eksempler og mot syntetiske data med kjent fasit. De neste trinnene tar reglene for aminoglykosid, selve regelfilen, valideringsverktøyet og til slutt en uavhengig gjennomgang."
+      ]
+    },
+    {
+      "dato": "2026-11-26",
+      "tittel": "Reglene kontrollert mot hele retningslinjen",
+      "merke": "Regler",
+      "tekst": [
+        "Mens analyseverktøyet gikk på det fulle uttrekket, begynte vi på en oppsummering av klassifiseringsgrepene til infeksjonskollegiet. Allerede det første eksempelet viste en feil tolkning: vi hadde regnet alternative regimer uten oppgitt vilkår som like riktige som standardbehandlingen. Slik skal ikke retningslinjen leses. Alt som ikke er standardbehandling, forutsetter en grunn, og grunnene står under «Spesielle hensyn».",
+        "Det førte til en gjennomgang rad for rad, og deretter til en full kontroll av regelfilen mot hele gjeldende retningslinje som PDF. Kontrollen fant flere feil enn ventet, særlig i regimene ved penicillinallergi, der et av midlene i en kombinasjon manglet. Årsaken var at reglene opprinnelig ble lagt inn fra oppsummeringer av nettsidene og ikke fra full tekst. Kontrollen er nå gjort med skript som kan kjøres på nytt, også mot eldre utgaver.",
+        "Alvorlighetsvurderingen er lagt om til fire trinn som følger stigen fra ikke mistenkt sepsis, via mulig sepsis og sepsis, til sirkulasjonssvikt eller septisk sjokk. Trinnet settes fra det som var kjent da behandlingen startet. Det avgjør hvilke anbefalinger legen kunne velge fra: organkapittelet for de minst syke, sepsisanbefalingene for de sykere, og bare anbefalingen for septisk sjokk på øverste trinn.",
+        "Fokus for infeksjonen settes ved utskrivning og var ofte ukjent ved innkomst. Derfor godtas anbefalingen for sepsis med ukjent fokus ved første behandling uansett endelig fokus, så lenge pasienten var syk nok til å høre hjemme i en sepsisanbefaling. Etter at mikroben er identifisert, gjelder den ikke lenger.",
+        "Et prinsipp ble slått fast underveis: studien måler mot retningslinjen slik den gjaldt på tidspunktet, verken strengere eller mildere. Der vi velger noe annet, skal det stå som en uttrykkelig beslutning.",
+        "Ingen av rettelsene er bygget inn ennå. De er ført i beslutningsloggen og i en byggeliste, og resten av funnene avklares ett for ett før byggingen starter. Dokumentet til infeksjonskollegiet skrives om når reglene er på plass."
+      ]
+    },
+    {
+      "dato": "2026-11-25",
+      "tittel": "Det fulle uttrekket er mottatt",
+      "merke": "Data",
+      "tekst": [
+        "Helseplattformen har levert det fulle uttrekket til analyserommet, med et følgebrev som beskriver filene. Før noe ble kjørt, leste vi brevet opp mot verktøyene våre. Det lønte seg: flere filer hadde fått nye navn, og kartleggingsskriptet ville ha lest tre ulike filer som samme tabell uten å si fra.",
+        "Kartleggingen viser at uttrekket henger sammen. Alle opphold har laboratoriedata, og resistensbestemmelsene finner sin dyrkning. Diagnosene dekker nå hele pasientens historikk, ikke bare oppholdet. Det gir bedre grunnlag for komorbiditet, men krever at vi skiller tydelig mellom diagnoser satt på selve oppholdet og diagnoser fra andre kontakter.",
+        "Tre regler er besluttet på grunnlag av kartleggingen. Oppholdets diagnoser er de som er registrert på selve oppholdet. Medisinsk historikk uten dato regnes som kjent da behandlingen ble valgt, fordi legen får den presentert når pasienten tas imot. ESBL leses fortsatt fra resistens mot tredjegenerasjons cefalosporiner, siden laboratorienes egen ESBL-markering sjelden er fylt ut.",
+        "Beregningen av optimal behandling følger nå nyrefunksjon og sirkulasjon gjennom hele forløpet. En aminoglykosiddose regnes ikke som feil når den ble gitt før lav nyrefunksjon var kjent. Den regnes som ikke optimal når pasienten hadde fått vasopressor de siste 72 timene eller hadde lavt blodtrykk de siste 6 timene før dosen.",
+        "Verktøyet er prøvd på et syntetisk datasett i samme størrelse som det fulle uttrekket. Neste trinn er første kjøring på reelle data. Foreløpige tall deles ikke før regelsettet er validert."
+      ]
+    },
+    {
+      "dato": "2026-11-24",
+      "tittel": "Hva visste legen da behandlingen startet?",
+      "merke": "Regelsett",
+      "tekst": [
+        "Alle pasientene i studien har bakteriemi. Hittil har regelsettet derfor regnet alle som alvorlig syke, og godtatt de brede regimene i retningslinjens sepsiskapittel for alle. Det er en svakhet: legen som valgte behandling, visste ikke at blodkulturen kom til å bli positiv.",
+        "Alvorlighet vurderes nå ut fra tegn rundt prøvetaking, i tre nivåer. Nivå 0 er ingen tegn. Nivå 1 er minst ett av NEWS2 på 5 eller mer, systolisk blodtrykk under 90, laktat over 2, vasopressor, eller opphold på intensiv eller overvåkning innen 24 timer. Nivå 2 er vasopressor, eller NEWS2 på 7 eller mer sammen med lavt blodtrykk eller høy laktat. De samme nivåene brukes overalt der retningslinjen skiller på alvorlighet.",
+        "På nivå 0 gjelder retningslinjens organkapittel. På nivå 1 godtas både organkapittelet og sepsiskapittelet. På nivå 2 gjelder bare sepsiskapittelet. Mangler NEWS2 og de andre tegnene, godtas begge. Den gamle regelen, der bakteriemi alltid teller som alvorlig, beholdes som sensitivitetsanalyse.",
+        "Samme tankegang gjelder aminoglykosid. En dose regnes som avvik bare når grunnen til å la være var synlig på forhånd: en eGFR under 30 som var svart ut minst én time før dosen, kjent kronisk nyresvikt, eller tegn på sirkulasjonssvikt før dosen.",
+        "Der retningslinjen knytter et alternativ til en klinisk mistanke, for eksempel om anaerob infeksjon, bruker vi diagnosekoder som støtter mistanken, slik som sår eller lokalisasjon. Finnes ingen slik kode, sier vi ikke at valget var feil, bare at det ikke kan avgjøres.",
+        "En begrensning følger med og skal stå i manus: fokus leses av diagnosekoder satt ved utskrivning. Da behandlingen startet, kan fokus ha vært uklart."
+      ]
+    },
+    {
+      "dato": "2026-11-23",
+      "tittel": "Første behandling i seks grupper",
+      "merke": "Regelsett",
+      "tekst": [
+        "Behandlingen som gis før noe mikrobiologisk svar foreligger, ble tidligere vurdert som enten i tråd med retningslinjen eller ikke. Det skiller dårlig mellom et likeverdig alternativ og et valg uten grunnlag. Regelmotoren deler nå første behandling i seks grupper: standardregimet, alternativ som retningslinjen fører opp uten vilkår, alternativ der vilkåret er oppfylt, alternativ der vilkåret ikke er oppfylt, behandling som ikke står i retningslinjen, og tilfeller der dataene ikke gir grunnlag for å avgjøre det.",
+        "Et alternativ uten vilkår regnes som like riktig som standardregimet. «Når aminoglykosid bør unngås» er et vilkår, og det regnes som oppfylt ved eGFR under 30, ved eGFR 30–59 hos pasienter på 80 år eller mer, ved sjokk, etter organtransplantasjon og ved graviditet i andre eller tredje trimester. Nyretoksiske legemidler kan vi ikke se i dataene. Det føres som en kjent begrensning.",
+        "Regelmotoren vurderer hvert regime slik det ble gitt, og velger ikke ut det beste når behandlingen endres før første svar.",
+        "Valideringsverktøyet er endret etter første prøving. Om et middel virker mot mikroben, hentes nå rett fra resistensbestemmelsen, slik at vurdereren slipper å krysse av fra en tabell som står rett over. Vurdereren svarer bare der midlet ikke er resistensbestemt. Før mikroben er kjent, spørres det om behandlingen er i tråd med retningslinjen; etterpå spørres det om den er optimal. Regelmotorens begrunnelser er skrevet om til vanlig språk.",
+        "Nyrefunksjonen følges nå gjennom forløpet i en egen beregning ved siden av den gjeldende, der bare verdien ved prøvetaking brukes. Formålet er å se hvor mye en slik endring betyr før den eventuelt tas i bruk."
+      ]
+    },
+    {
+      "dato": "2026-11-22",
+      "tittel": "Klinisk validering i to runder",
+      "merke": "Validering",
+      "tekst": [
+        "Den opprinnelige planen var at to mikrobiologer skulle klassifisere et utvalg episoder blindet. Vi går i stedet for et panel på minst fire og helst åtte vurderere, både mikrobiologer og infeksjonsmedisinere, og deler arbeidet i to runder med ulikt formål.",
+        "Første runde skal forbedre regelsettet. Vurdereren gir sin egen vurdering først og får deretter se regelmotorens. Der de er uenige, begrunner vurdereren hvorfor. Andre runde skal måle det ferdige regelsettet på nye forløp, uten at regelmotorens vurdering vises. Noen av vurdererne deltar bare i andre runde, slik at vi kan se om regelmotoren stemmer like godt med kolleger som ikke har vært med på å justere den.",
+        "Vurderingen gjøres mot nasjonal retningslinje og resistenssvar. Dose vurderes ikke. Diagnosekodene settes ved utskrivning og viser ikke nødvendigvis hva som var kjent da behandlingen startet. Det beskrives som en svakhet i metoden.",
+        "Foreløpige resultater som sammenligner sykehus, vises ikke utenfor prosjektgruppen før regelsettet er validert."
+      ]
+    },
+    {
+      "dato": "2026-11-20",
+      "tittel": "ESBL defineres fra resistensbestemmelsen",
+      "merke": "Definisjoner",
+      "tekst": [
+        "Vi undersøkte om resultatet fra laboratorienes ESBL-konfirmasjonstest kunne hentes ut. Testene er ikke koblet til det enkelte isolatet, og rutinene for hvordan funnet gis ut, varierer mellom laboratoriene.",
+        "Studien definerer derfor ESBL ut fra resistensbestemmelsen: Enterobacterales utenom AmpC-artene som ikke er følsomme for tredjegenerasjons cefalosporiner. Regelen blir lik for alle sykehus, og det er viktigere i en studie som sammenligner sykehus enn at mekanismen er bekreftet i hvert tilfelle. Detaljene i regelen er et forslag som skal bekreftes.",
+        "Hoveddiagnosen for oppholdet hentes fra diagnosen som er satt på kontakten. Diagnosen som rapporteres til Norsk pasientregister, er ikke tilgjengelig i rapporteringsdatabasen ennå. Dette føres som en begrensning i metoden."
+      ]
+    },
+    {
+      "dato": "2026-11-19",
+      "tittel": "Hurtigtesten virker, og ESBL mangler i uttrekket",
+      "merke": "Testuttrekk",
+      "tekst": [
+        "Siste versjon av verktøyet er kjørt på testuttrekket. Hurtigtest fra positiv flaske teller nå som første identifikasjon når den påviser agenset på arts- eller slektsnivå, og tiden til første identifikasjon blir kortere der slike tester brukes.",
+        "Kjøringen viste to mangler. Regelfilen kjente ikke igjen alle resistenskomponentene laboratoriene bruker; de er nå lagt inn og kontrolleres med en egen test. Og ESBL kan ikke leses fra resistensbestemmelsen alene, fordi funnet gis i en egen konfirmasjonstest som ikke var med i uttrekket. Den er bestilt.",
+        "Tidspunktet for mottak i laboratoriet viste seg å ligge tett på prøvetakingen ved alle sykehus. Det sier derfor lite om transport og er tatt ut som forklaringsvariabel i analysene. Det vises fortsatt i beskrivelsen av flyten."
+      ]
+    },
+    {
+      "dato": "2026-11-18",
+      "tittel": "Mottak er ikke innsetting",
+      "merke": "Definisjoner",
+      "tekst": [
+        "Vi trodde at mottakstiden for blodkulturflasken var tidspunktet flasken ble satt inn i instrumentet. Laboratoriet ved St. Olavs hospital har avklart at det er en manuell registrering i mottak, før innsetting. Tidspunktet for innsetting finnes ikke som eget felt for alle laboratoriene.",
+        "Studien bruker derfor «mottak» for det det er. Tiden fra mottak til flaskesignal inneholder ventetid før innsetting og omtales ikke som tid til positivitet. Vi legger ikke inn beregnede tidspunkt. Tiden fra prøvetaking til flaskesignal, som hovedanalysene bygger på, er ikke berørt.",
+        "Korrespondansen med Helseplattformen og laboratoriene føres nå i en egen logg sammen med beslutningsloggen."
+      ]
+    },
+    {
+      "dato": "2026-11-18",
+      "tittel": "Informasjon til pasientene er publisert",
+      "merke": "Godkjenning",
+      "tekst": [
+        "Helse Møre og Romsdal har lagt ut informasjon om prosjektet til pasienter og pårørende. Teksten forklarer hva vi forsker på, hvilke opplysninger som brukes, og hvilke rettigheter den enkelte har.",
+        "St. Olavs hospital og Helse Nord-Trøndelag blir bedt om å legge ut den samme informasjonen."
+      ],
+      "lenke": {
+        "tekst": "Les informasjonen på helse-mr.no",
+        "url": "https://www.helse-mr.no/fag-og-forsking/forsking-og-innovasjon/forskingsaktivitet/antibiotika-blodbaneinfeksjoner/"
+      }
+    },
+    {
+      "dato": "2026-11-18",
+      "tittel": "Retningslinjen har endret seg i studieperioden",
+      "merke": "Definisjoner",
+      "tekst": [
+        "Et av endepunktene er om den første behandlingen fulgte retningslinjen «Antibiotika i sykehus». Retningslinjen er endret flere ganger siden 2022, og vi har bestemt at hver episode skal måles mot anbefalingen som gjaldt den dagen blodkulturen ble tatt.",
+        "Regelfilen har nå gyldighetsdatoer for hvert regime. Der den tidligere anbefalingen ikke er skaffet, blir episoden «ikke vurderbar» i stedet for å bli målt mot en anbefaling som ikke fantes da.",
+        "Helsedirektoratet har sendt retningslinjen slik den var før revisjonen. Den dekker bare ett kapittel i studieperioden. Vi har bedt om resten. Datoene i endringsloggen er kontrollert i en uavhengig gjennomgang."
+      ]
+    },
+    {
+      "dato": "2026-11-16",
+      "tittel": "Hurtigtesten har fått sin plass i modellen",
+      "merke": "Verktøy",
+      "tekst": [
+        "Noen laboratorier kjører et PCR-panel direkte fra den positive flasken. Navnene på panelets komponenter er nå med i uttrekket, så vi kan se hva panelet påviste.",
+        "Når panelet påviser en art eller slekt som også dyrkes, regnes det som første identifikasjon. Svar som bare angir en gruppe, for eksempel Enterobacterales, teller ikke. Resistensgener rapporteres, men vurderingen av behandlingen følger fortsatt resistensbestemmelsen.",
+        "Dette er lagt inn med en egen regelfil og er foreløpig et forslag som prosjektleder skal ta stilling til. Tid til identifikasjon ved dyrkning rapporteres for seg."
+      ]
+    },
+    {
+      "dato": "2026-11-16",
+      "tittel": "Andre testuttrekk: det meste er på plass",
+      "merke": "Data",
+      "tekst": [
+        "Det nye testuttrekket har med alle ti sykehus og laboratorieresultatene som manglet i det første. Kartleggingsskriptet og analyseverktøyet ble kjørt to ganger i analyserommet i løpet av dagen.",
+        "Tre mangler er meldt tilbake til Helseplattformen: kolonnene for start og slutt på ordinasjon er tomme, medikamenttabellen ser ut til å være kuttet ved et rundt antall rader, og hoveddiagnosen for det aktuelle oppholdet kan ikke skilles fra pasientens tidligere diagnoser.",
+        "Behandlingsresultatene tolkes ikke før medikamenttabellen er bekreftet komplett."
+      ]
+    },
+    {
+      "dato": "2026-11-16",
+      "tittel": "Strengere skjerming av tall som tas ut",
+      "merke": "Personvern",
+      "tekst": [
+        "Resultater som skal ut av analyserommet, legges nå i en egen mappe. Alt annet blir liggende i en mappe som ikke skal ut.",
+        "Den aggregerte filen skjulte små tall, men et skjult tall kunne i noen tilfeller regnes ut fra summen. Det er rettet: tall som kan avsløre et lite tall, skjules også, og sykehus med få episoder får ingen fordeling."
+      ]
+    },
+    {
+      "dato": "2026-11-16",
+      "tittel": "Reinnleggelse og overflytting er definert",
+      "merke": "Definisjoner",
+      "tekst": [
+        "Mange nye innleggelser kort tid etter utskrivning er i realiteten overflyttinger mellom sykehus. Uplanlagt reinnleggelse er nå definert som akutt innleggelse innen 30 dager som ikke er en overflytting.",
+        "Som overflytting regnes innleggelse fra en annen institusjon i spesialisthelsetjenesten, eller innleggelse ved et annet sykehus innen 24 timer etter utskrivning."
+      ]
+    },
+    {
+      "dato": "2026-11-13",
+      "tittel": "Strukturrapporten forklarer hva som manglet",
+      "merke": "Data",
+      "tekst": [
+        "Rapporten fra analyserommet avklarte flere ting vi har lurt på. Laboratorieresultatene manglet for flasker som inkuberes ved ett sykehus og dyrkes ved et annet, fordi dyrkningen da får et eget prøvenummer. Det er meldt til Helseplattformen.",
+        "Et blodkultursett har ingen egen nøkkel i dataene. Flaskene i et sett kjennes igjen på at de er tatt samtidig. Foreløpige svar er lagret som egne versjoner, så tid til første svar på identifikasjon og resistens kan måles slik vi har bestemt.",
+        "Analyseverktøyet er bygget om etter dette, og det er laget nye syntetiske data med samme oppbygning som de reelle tabellene."
+      ]
+    },
+    {
+      "dato": "2026-11-13",
+      "tittel": "Informasjon til pasientene er sendt til publisering",
+      "merke": "Godkjenning",
+      "tekst": [
+        "Prosjektet har fritak fra samtykke. Da skal pasientene kunne lese om prosjektet på helseforetakets nettsider: hva vi forsker på, hvilke opplysninger som brukes, hvor lenge de oppbevares og hvilke rettigheter de har. Teksten er skrevet for lesere uten fagbakgrunn og sendt til forskningsseksjonen."
+      ]
+    },
+    {
+      "dato": "2026-11-13",
+      "tittel": "R er satt opp i analyserommet",
+      "merke": "Verktøy",
+      "tekst": [
+        "R og RStudio er installert i analyserommet, med pakkene for overlevelsesanalyse, blandede modeller og imputasjon. Dermed kan analyseskriptet prøves på resultatfilene fra verktøyet."
+      ]
+    },
+    {
+      "dato": "2026-11-13",
+      "tittel": "Skript som kartlegger dataene uten å ta dem ut",
+      "merke": "Verktøy",
+      "tekst": [
+        "Vi har flere ganger endt i usikkerhet om hvordan tabellene i uttrekket faktisk er bygget opp. Nå er det laget et skript som kjøres i analyserommet og beskriver strukturen: hva et blodkultursett er i dataene, om foreløpige svar ligger i tabellene, hvilke tidspunkt som er registrert av instrument og hvilke av personale, og hvilke kontakter som mangler i hvilke tabeller.",
+        "Rapporten inneholder ingen ID-er, enkelttidspunkt eller enkeltrader. Før skriptet ble tatt i bruk, ble det gjennomgått av en uavhengig kontroll som plantet prøveverdier i testdata for å se om noe kunne lekke. Funnene ble rettet."
+      ]
+    },
+    {
+      "dato": "2026-11-12",
+      "tittel": "Testuttrekket viser hva som må rettes før fullt uttrekk",
+      "merke": "Data",
+      "tekst": [
+        "Kjøringen på testuttrekket viste at laboratorietabellene ikke var komplette, og at ett av sykehusene manglet helt. Helseplattformen har forklart hvordan identifikasjon og resistensbestemmelse kobles sammen per isolat, og et nytt testuttrekk er under planlegging.",
+        "Vi legger regelarbeidet til side en periode og konsentrerer oss om å forstå dataene."
+      ]
+    },
+    {
+      "dato": "2026-11-11",
+      "tittel": "Svartid måles til første svar",
+      "merke": "Definisjoner",
+      "tekst": [
+        "Tid til identifikasjon og tid til resistenssvar regnes til første svar som er tilgjengelig for klinikeren, ikke til endelig svar. Det er første svar som kan endre behandlingen.",
+        "Samme dag ble det tatt stilling til hvordan sju resistenskomponenter skal tolkes, blant annet screeningtester som bare gjelder enkelte arter."
+      ]
+    },
+    {
+      "dato": "2026-11-10",
+      "tittel": "Analyseverktøyet kjørt i analyserommet for første gang",
+      "merke": "Verktøy",
+      "tekst": [
+        "Verktøyet leser uttrekksfilene, bygger episoder, vurderer behandlingen mot reglene og lager en resultatfil. Det kjører i nettleseren på maskinen i analyserommet og trenger ingen installasjon.",
+        "Svarene fra kartleggingen av laboratoriene er lagt inn som forklaringsvariabler. Prøvetakingstidspunktet er tidsorigo i alle modeller, i tråd med protokollen."
+      ]
+    },
+    {
+      "dato": "2026-11-09",
+      "tittel": "Utvikling på syntetiske data",
+      "merke": "Verktøy",
+      "tekst": [
+        "For å kunne utvikle utenfor analyserommet er det laget et syntetisk datasett med samme kolonner som uttrekket. Fordelingen av agens og resistens følger norske overvåkingsdata, slik at de vanligste forløpene er dekket."
+      ]
+    },
+    {
+      "dato": "2026-10-22",
+      "tittel": "Definisjonene er besluttet",
+      "merke": "Definisjoner",
+      "tekst": [
+        "Tolv definisjoner er fastsatt: tidsorigo, episode, forurensning, virkende behandling, optimal behandling, endepunkter og statistisk modell.",
+        "Tidsorigo er prøvetakingstidspunktet for første blodkultursett. Virkende behandling er første gitte dose av et middel agens er følsomt for. Optimal behandling er det smaleste regimet retningslinjen anbefaler, gitt fokus, agens, resistens, nyrefunksjon og allergi."
+      ]
+    },
+    {
+      "dato": "2026-10-15",
+      "datotekst": "Oktober 2026",
+      "tittel": "Første testuttrekk gjennomgått",
+      "merke": "Data",
+      "tekst": [
+        "Helseplattformen leverte et testuttrekk. Tabellene er gjennomgått kolonne for kolonne og beskrevet i et eget dokument, med en liste over spørsmål som måtte avklares."
+      ]
+    },
+    {
+      "dato": "2026-09-01",
+      "datotekst": "Sommer og høst 2026",
+      "tittel": "Alle ti sykehus har svart på kartleggingen",
+      "merke": "Kartlegging",
+      "tekst": [
+        "Sykehusene har beskrevet hvordan blodkulturer håndteres: hvor flaskene inkuberes, åpningstider, transport, metoder for hurtig identifikasjon og resistensbestemmelse, og hvordan positive funn varsles.",
+        "Svarene brukes til å undersøke om forskjeller i laboratoriehåndtering henger sammen med tid til virkende behandling."
+      ]
+    },
+    {
+      "dato": "2026-05-19",
+      "tittel": "Prosjektet er godkjent av REK",
+      "merke": "Godkjenning",
+      "tekst": [
+        "Regional komité for medisinsk og helsefaglig forskningsetikk har godkjent prosjektet med vilkår (søknad 981558). Godkjenningen gir fritak fra samtykkekravet. Opplysningene behandles pseudonymisert i Helsedatasenterets analyserom."
+      ]
+    }
+  ],
+  "om": {
+    "tittel": "Tid til virkende og optimal antibiotikabehandling ved blodbaneinfeksjoner",
+    "avsnitt": [
+      "Pasienter med bakterier i blodet trenger raskt et antibiotikum som virker. Like viktig er det å gå over til det smaleste midlet som gjør jobben, så snart laboratoriet har svar. Prosjektet måler hvor lang tid dette tar ved sykehusene i Helse Midt-Norge.",
+      "Vi undersøker om tiden varierer mellom sykehus, om forskjeller i laboratoriets håndtering og tilgang til infeksjonsmedisinsk kompetanse forklarer variasjonen, og om den har betydning for dødelighet, liggetid og reinnleggelser.",
+      "Studien er retrospektiv og bruker strukturerte opplysninger fra Helseplattformen. Ti sykehus inngår."
+    ],
+    "fakta": [
+      [
+        "Prosjektleder",
+        "Einar Nilsen, Helse Møre og Romsdal"
+      ],
+      [
+        "Forskningsansvarlig",
+        "Helse Møre og Romsdal HF"
+      ],
+      [
+        "Godkjenning",
+        "REK midt, søknad 981558, 19. mai 2026"
+      ],
+      [
+        "Datakilde",
+        "Helseplattformen"
+      ],
+      [
+        "Analyse",
+        "Helsedatasenterets analyserom"
+      ]
+    ],
+    "personvern": "Denne siden inneholder ingen pasientopplysninger og ingen resultater. Alle data behandles i et sikkert analyserom, og bare tall på gruppenivå tas ut."
+  }
 }
