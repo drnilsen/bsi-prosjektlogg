@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-11-29T15:10",
-  "melding": "Nytt mål: hvor raskt behandlingen rettes når prøvesvaret viser at den ikke virker.",
-  "status": "Byggingen av de nye reglene pågår trinn for trinn. Reglene for optimal behandling og nedtrapping er ferdige, og to nye mål for korrigering etter prøvesvar er på plass. Alvorlighetstrinnene i vurderingen av første antibiotikavalg er bygget som pilot og venter på gjennomgang. Alt kontrolleres mot håndsatte eksempler og syntetiske data før det tas i bruk på reelle data. Ingen resultater foreligger.",
+  "oppdatert": "2026-11-30T16:20",
+  "melding": "Alvorlighetstrinnene er bygget inn i vurderingen av første antibiotikavalg.",
+  "status": "Reglene for første antibiotikavalg er lagt om til fire alvorlighetstrinn og kontrollert mot håndsatte eksempler og syntetiske data. Det meste av regelsettet for dagens retningslinje er ferdig; noen grupper av anbefalinger gjenstår. Deretter kommer valideringsverktøyet, en uavhengig gjennomgang og de eldre utgavene av retningslinjen. Ingen resultater foreligger.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -16,12 +16,12 @@
     {
       "navn": "Definisjoner og regler",
       "status": "pagar",
-      "tekst": "Optimal behandling og nedtrapping er ferdig definert; reglene for første antibiotikavalg per alvorlighetstrinn er til gjennomgang"
+      "tekst": "Reglene for første antibiotikavalg per alvorlighetstrinn er besluttet; noen grupper av anbefalinger gjenstår å bygge"
     },
     {
       "navn": "Analyseverktøy",
       "status": "pagar",
-      "tekst": "Fem byggetrinn er ferdige og kontrollert; ett er bygget som pilot og venter på godkjenning"
+      "tekst": "Ni byggetrinn er ferdige og kontrollert; ett er bygget som pilot og venter på gjennomgang"
     },
     {
       "navn": "Testuttrekk",
@@ -107,6 +107,20 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-11-30",
+      "tittel": "Hvor syk var pasienten da behandlingen startet?",
+      "merke": "Regler",
+      "tekst": [
+        "Retningslinjen har ulike anbefalinger for samme infeksjon, avhengig av hvor syk pasienten er. Studien måler nå det første antibiotikavalget mot den anbefalingen som gjaldt da regimet startet. Hvert regime får et alvorlighetstrinn fra 0 til 3, satt fra NEWS2, blodtrykk, laktat og vasopressor slik de var kjent på det tidspunktet. Trinn 3 er sirkulasjonssvikt eller septisk sjokk.",
+        "Uten tegn på sepsis gjelder anbefalingen for selve infeksjonen. Ved mulig sepsis gjelder i tillegg sepsisanbefalingene. Ved septisk sjokk gjelder bare sjokkanbefalingen, og regimer med aminoglykosid godtas ikke. Noen fokus har egne regler: infeksjon i sentralnervesystemet måles ikke mot den generelle sepsisanbefalingen, og prostatitt måles ikke mot anbefalingene for urinveisinfeksjon.",
+        "Alvorlighet ved samfunnservervet pneumoni settes nå fra CRB-65, slik retningslinjen gjør, og ikke fra NEWS2. De to gir ulike svar. En eldre pasient med feber og oksygenbehov kan ha høy NEWS2 og likevel lav CRB-65, og da er penicillin alene riktig valg etter retningslinjen.",
+        "Bredspektrede alternativer uten aminoglykosid, som cefotaksim eller piperacillin/tazobaktam alene, regnes som begrunnet bare når pasienten hadde en grunn til å unngå aminoglykosid eller har registrert penicillinallergi. Har pasienten risiko for ESBL, godtas de heller ikke da. Dette er regelen som flytter flest forløp, og den er i tråd med målet om mindre bruk av bredspektrede midler.",
+        "To avklaringer handler om hva vi ikke skal straffe. Registrert allergi gir rett til å velge allergialternativet, men det regnes ikke som feil å gi standardbehandlingen likevel, fordi allergiopplysningene ofte er unøyaktige. Og smalspektret behandling uten aminoglykosid, som penicillin alene ved sepsis, godtas ikke selv om pasienten hadde grunn til å unngå aminoglykosid. Da er det retningslinjens alternativ som gjelder.",
+        "Den siste regelen ble først bygget feil, fordi en tidligere beslutning var skrevet ned for vidt. Det ble fanget opp da resultatet ble lagt fram, før noe var tatt i bruk. Etter dette leses begrunnelsen for hver beslutning på nytt før den bygges.",
+        "Ett punkt er satt av til infeksjonslegene som skal se på regelsettet: pasienter uten kjent fokus og uten tegn på sepsis måles i dag mot sepsisanbefalingen. Om det er riktig, bør de vurdere."
+      ]
+    },
     {
       "dato": "2026-11-29",
       "tittel": "Hvor raskt rettes behandlingen når svaret kommer?",
