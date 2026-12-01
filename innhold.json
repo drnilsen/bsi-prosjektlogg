@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-11-30T16:20",
-  "melding": "Alvorlighetstrinnene er bygget inn i vurderingen av første antibiotikavalg.",
-  "status": "Reglene for første antibiotikavalg er lagt om til fire alvorlighetstrinn og kontrollert mot håndsatte eksempler og syntetiske data. Det meste av regelsettet for dagens retningslinje er ferdig; noen grupper av anbefalinger gjenstår. Deretter kommer valideringsverktøyet, en uavhengig gjennomgang og de eldre utgavene av retningslinjen. Ingen resultater foreligger.",
+  "oppdatert": "2026-12-01T17:15",
+  "melding": "Flere grupper av anbefalinger er bygget, og kriteriene for alvorlighetstrinnene prøves ut i en ny form.",
+  "status": "Reglene for første antibiotikavalg er utvidet med blant annet hjerneabscess, leverabscess, gastroenteritt og proteseinfeksjon. Kriteriene for alvorlighetstrinnene er lagt nærmere definisjonene av sepsisrisiko og septisk sjokk i en pilot som ikke er tatt i bruk ennå. Noen grupper av anbefalinger gjenstår før valideringsverktøyet, en uavhengig gjennomgang og de eldre utgavene av retningslinjen. Ingen resultater foreligger.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -16,12 +16,12 @@
     {
       "navn": "Definisjoner og regler",
       "status": "pagar",
-      "tekst": "Reglene for første antibiotikavalg per alvorlighetstrinn er besluttet; noen grupper av anbefalinger gjenstår å bygge"
+      "tekst": "Kriteriene for alvorlighetstrinnene prøves ut i ny form; noen grupper av anbefalinger gjenstår å bygge"
     },
     {
       "navn": "Analyseverktøy",
       "status": "pagar",
-      "tekst": "Ni byggetrinn er ferdige og kontrollert; ett er bygget som pilot og venter på gjennomgang"
+      "tekst": "Tolv byggetrinn er ferdige og kontrollert; to piloter venter på godkjenning"
     },
     {
       "navn": "Testuttrekk",
@@ -107,6 +107,19 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-01",
+      "tittel": "Når er pasienten «systemisk påvirket»?",
+      "merke": "Regler",
+      "tekst": [
+        "Dagens arbeid handlet mest om bein- og leddinfeksjoner, og endte med at selve alvorlighetstrinnene ble tatt opp til ny vurdering.",
+        "Anbefalingene for septisk artritt, osteomyelitt og proteseinfeksjon har egne regimer for den systemisk påvirkede pasienten. Vi prøvde først å la anbefalingen for sepsis fra hud og bløtvev gjelde for disse pasientene, men gikk bort fra det samme dag. Retningslinjens egne rader for systemisk påvirket pasient brukes fram til septisk sjokk, og da gjelder sjokkanbefalingen. Den generelle anbefalingen for sepsis med ukjent fokus brukes ikke, fordi den ikke gir den stafylokokkdekningen disse infeksjonene krever.",
+        "Det reiste spørsmålet om hvor grensen for «systemisk påvirket» går. Trinnene har til nå hatt egne terskler. I en pilot er de lagt nærmere definisjonene klinikerne kjenner: moderat risiko ved NEWS2 på 5–6, høy risiko ved NEWS2 på 7 eller mer eller ved 5 eller mer med én enkeltparameter på høyeste skår, og septisk sjokk ved vasopressor sammen med laktat over 2. Er laktat ikke målt, teller vasopressor alene. Lavt blodtrykk og høyt laktat gir fortsatt høy risiko uavhengig av NEWS2.",
+        "Endringen flytter mange forløp fra moderat til høy risiko, og langt færre regnes som septisk sjokk. Det påvirker hvilken anbefaling det første antibiotikavalget måles mot, så piloten tas ikke i bruk før den er gjennomgått og effekten er telt opp i analyserommet.",
+        "Ellers er det bygget regler for hjerneabscess, peritonsillær abscess, leverabscess og gastroenteritt, og septisk artritt skilles nå fra osteomyelitt og spondylodiskitt ut fra diagnosekoden, fordi anbefalingene er ulike på to punkter. All registrert penicillinallergi teller som allergi, uansett hvordan den er gradert i journalen.",
+        "Alt er kontrollert mot håndsatte eksempler og syntetiske data. Ingen resultater fra reelle data foreligger."
+      ]
+    },
     {
       "dato": "2026-11-30",
       "tittel": "Hvor syk var pasienten da behandlingen startet?",
