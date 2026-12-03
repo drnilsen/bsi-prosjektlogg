@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-01T17:15",
-  "melding": "Flere grupper av anbefalinger er bygget, og kriteriene for alvorlighetstrinnene prøves ut i en ny form.",
-  "status": "Reglene for første antibiotikavalg er utvidet med blant annet hjerneabscess, leverabscess, gastroenteritt og proteseinfeksjon. Kriteriene for alvorlighetstrinnene er lagt nærmere definisjonene av sepsisrisiko og septisk sjokk i en pilot som ikke er tatt i bruk ennå. Noen grupper av anbefalinger gjenstår før valideringsverktøyet, en uavhengig gjennomgang og de eldre utgavene av retningslinjen. Ingen resultater foreligger.",
+  "oppdatert": "2026-12-03T18:55",
+  "melding": "Reglene for dagens utgave av retningslinjen er ferdig bygget. Arbeidet med de eldre utgavene er i gang.",
+  "status": "Reglene for første antibiotikavalg etter dagens utgave av retningslinjen er ferdige, med alvorlighetstrinn som følger de anerkjente NEWS2-grensene. Nå bygges de eldre utgavene inn, slik at hvert forløp måles mot teksten som gjaldt da blodkulturen ble tatt. Deretter kjøres modellen på hele materialet, før et notat til infeksjonsmedisinerne og valideringsverktøyet. Ingen resultater foreligger.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -16,12 +16,12 @@
     {
       "navn": "Definisjoner og regler",
       "status": "pagar",
-      "tekst": "Kriteriene for alvorlighetstrinnene prøves ut i ny form; noen grupper av anbefalinger gjenstår å bygge"
+      "tekst": "Dagens utgave av retningslinjen er ferdig bygget; eldre utgaver bygges inn"
     },
     {
       "navn": "Analyseverktøy",
       "status": "pagar",
-      "tekst": "Tolv byggetrinn er ferdige og kontrollert; to piloter venter på godkjenning"
+      "tekst": "Ny pakke med analyseskript er klar til prøvekjøring; én pilot venter på godkjenning"
     },
     {
       "navn": "Testuttrekk",
@@ -107,6 +107,18 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-03",
+      "tittel": "Hvilken retningslinje gjaldt den dagen?",
+      "merke": "Regler",
+      "tekst": [
+        "De to siste dagene er reglene for dagens utgave av Antibiotika i sykehus gjort ferdige. Det siste som kom på plass, var infeksjon rundt osteosyntesemateriale, osteomyelitt ved diabetisk fotsår, bittskader og de ulike abdominale infeksjonene. Alvorlighetstrinnene følger nå de internasjonalt brukte NEWS2-grensene, og behandling med vasopressor regnes alltid som høyeste trinn.",
+        "Vi har også gått gjennom reglene for optimal behandling ved infeksjon i sentralnervesystemet. Ved slike infeksjoner regnes ikke kloksacillin som optimalt, fordi det trenger dårlig inn. Infeksjoner utenfor dura, som epidural abscess, er unntatt.",
+        "Studieperioden strekker seg over flere revisjoner av retningslinjen. Et antibiotikavalg skal måles mot teksten som gjaldt da blodkulturen ble tatt, ikke mot dagens. Helsedirektoratet har sendt oss fagnettverkets arbeidsdokumenter fra de tidligere revisjonene, siden de publiserte versjonene ikke lar seg hente ut. Vi bruker dem som kilde og merker tydelig at det er arbeidsdokumenter.",
+        "Første del er bygget som pilot: samfunnservervet pneumoni og KOLS-forverring slik anbefalingene var før november 2023. Forskjellene er små, men de finnes. Enkelte regimer som er likeverdige i dag, sto ikke i den eldre teksten, og omvendt. Endokarditt, febril nøytropeni og meningitt står for tur. Der eldre tekst mangler, blir forløpene stående som ikke vurderbare i stedet for å måles mot feil utgave.",
+        "Et første informasjonsskriv til infeksjonsmedisinere og mikrobiologer i regionen er under arbeid. Det beskriver studien, begrensningene i registerdata og hvordan fagfolk kan bidra til å kvalitetssikre reglene."
+      ]
+    },
     {
       "dato": "2026-12-01",
       "tittel": "Når er pasienten «systemisk påvirket»?",
