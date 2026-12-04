@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-03T18:55",
-  "melding": "Reglene for dagens utgave av retningslinjen er ferdig bygget. Arbeidet med de eldre utgavene er i gang.",
-  "status": "Reglene for første antibiotikavalg etter dagens utgave av retningslinjen er ferdige, med alvorlighetstrinn som følger de anerkjente NEWS2-grensene. Nå bygges de eldre utgavene inn, slik at hvert forløp måles mot teksten som gjaldt da blodkulturen ble tatt. Deretter kjøres modellen på hele materialet, før et notat til infeksjonsmedisinerne og valideringsverktøyet. Ingen resultater foreligger.",
+  "oppdatert": "2026-12-04T22:10",
+  "melding": "Analyseverktøyet er utvidet og samlet i én pakke. Sykehusene sammenlignes nå med regionsnittet, ikke med et referansesykehus.",
+  "status": "Analyseverktøyet er prøvekjørt én gang i analyserommet og utvidet etter gjennomgangen. Sykehusene sammenlignes nå med gjennomsnittet for regionen, og det er lagt til sammenligning mellom de tre helseforetakene. Neste trinn er en ny kjøring med den samlede pakken. Ingen resultater foreligger.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -21,7 +21,7 @@
     {
       "navn": "Analyseverktøy",
       "status": "pagar",
-      "tekst": "Ny pakke med analyseskript er klar til prøvekjøring; én pilot venter på godkjenning"
+      "tekst": "Prøvekjørt én gang og utvidet; samlet pakke klar til ny kjøring"
     },
     {
       "navn": "Testuttrekk",
@@ -31,7 +31,7 @@
     {
       "navn": "Fullt uttrekk",
       "status": "pagar",
-      "tekst": "Mottatt og kartlagt; første kjøring pågår i analyserommet"
+      "tekst": "Mottatt og kartlagt; første prøvekjøring gjort i analyserommet"
     },
     {
       "navn": "Analyse",
@@ -67,7 +67,7 @@
       "gruppe": "bidra",
       "tittel": "Gjennomgå analyseskriptet mot protokollen",
       "hvem": "Statistiker",
-      "tekst": "Skriptet i R er skrevet for Fine–Gray-modeller med sykehus som tilfeldig effekt og tid til virkende behandling som tidsavhengig eksponering i dødelighetsmodellen. R og pakkene er på plass i analyserommet, men skriptet er ikke kjørt på reelle data ennå."
+      "tekst": "Skriptet i R bruker Fine–Gray-modeller med sykehus som tilfeldig effekt og tid til virkende behandling som tidsavhengig eksponering i dødelighetsmodellen. Hvert sykehus sammenlignes med det uveide regionsnittet. Skriptet er prøvekjørt i analyserommet og trenger nå et kritisk blikk fra en statistiker."
     },
     {
       "gruppe": "venter",
@@ -89,9 +89,15 @@
     },
     {
       "gruppe": "pagar",
-      "tittel": "Første kjøring på det fulle uttrekket",
+      "tittel": "Ny kjøring med den samlede pakken",
       "hvem": "Prosjektleder",
-      "tekst": "Uttrekket er mottatt og strukturen kartlagt. Neste trinn er å kjøre analyseverktøyet på det og gå gjennom kjøreloggen. Vi venter ukjente navn på organismer og resistenskomponenter fra laboratoriene, og retter regelfilene etter det. Hovedanalysen kommer først når regelsettet er validert."
+      "tekst": "Første prøvekjøring er gjennomgått, og verktøyet er rettet og utvidet etter den. Datamodellen og analyseskriptet kjøres nå på nytt med fast uttrekksdato. Bare tall på gruppenivå som har passert kontrollen for små tall, tas ut. Hovedanalysen kommer først når regelsettet er validert."
+    },
+    {
+      "gruppe": "pagar",
+      "tittel": "Er pasientene som får optimal behandling friskere?",
+      "hvem": "Prosjektleder",
+      "tekst": "Hvis pasienter som får optimal behandling har lavere dødelighet, kan det skyldes at de var mindre syke fra starten. Gruppene skal sammenlignes på komorbiditet, NEWS2, septisk sjokk og alvorlighetstrinn, og vi vurderer metoder som propensity score for å skille effekten av behandlingen fra forskjeller mellom pasientene."
     },
     {
       "gruppe": "venter",
@@ -107,6 +113,20 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-04",
+      "tittel": "Ingen fasit blant sykehusene",
+      "merke": "Analyse",
+      "tekst": [
+        "Fredagen gikk med til analyseverktøyet. Etter en første prøvekjøring i analyserommet ble skriptet gjennomgått og utvidet, og alt er nå samlet i én pakke som kjøres på nytt.",
+        "Den viktigste endringen gjelder hvordan sykehusene sammenlignes. Ingen sykehus brukes lenger som referanse. Hvert sykehus sammenlignes i stedet med det uveide gjennomsnittet for regionen. Da blir ikke noe sykehus en fasit de andre måles mot, og resultatet viser bare om et sykehus skiller seg fra regionen som helhet.",
+        "Protokollen beskriver også en sammenligning mellom de tre helseforetakene, Helse Møre og Romsdal, Helse Nord-Trøndelag og St. Olavs hospital. Den er nå lagt inn. St. Olavs hospital Lian og Røros tas ikke med i studien.",
+        "Det er lagt til flere analyser: optimal behandling fordelt på mikrobe og infeksjonsfokus, bruk av aminoglykosid, en egen analyse for pasienter med septisk sjokk, og dødelighet fordelt på risikofaktorer som mikrobe, diagnose, NEWS2 og sjokk. Disse beskriver materialet og gjør det lettere å se om modellene tar høyde for de viktigste forskjellene mellom pasientene.",
+        "Kjøringen er også gjort enklere. Datamodellen, tilleggskontrollene og kartleggingen av strukturen starter nå med ett klikk, og alt som kan tas ut av analyserommet havner i én mappe. Kontrollen av små tall er strammet inn, slik at ingen celler kan regnes tilbake fra summer.",
+        "Neste spørsmål er om pasientene som får optimal behandling, rett og slett er friskere. Det skal undersøkes ved å sammenligne gruppene på komorbiditet, NEWS2, sjokk og alvorlighetstrinn før behandlingseffekten tolkes.",
+        "Til uka presenteres studien for infeksjonsmedisinere og mikrobiologer i regionen, med invitasjon til å være med på den faglige gjennomgangen av reglene. Ingen resultater foreligger."
+      ]
+    },
     {
       "dato": "2026-12-03",
       "tittel": "Hvilken retningslinje gjaldt den dagen?",
