@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-07T18:30",
-  "melding": "Ny metodeplan og strengere definisjon av septisk sjokk. Analyseverktøyet er kjørt på nytt i analyserommet, og eksporten gjennomgås nå.",
-  "status": "Analyseverktøyet er utvidet etter en gjennomgang av litteratur og metoder, og septisk sjokk følger nå Sepsis-3. Den nye pakken er kjørt i analyserommet, og tallene på gruppenivå gjennomgås før noe tas ut. Ingen resultater foreligger.",
+  "oppdatert": "2026-12-08T15:30",
+  "melding": "Studien er presentert for fagmiljøet. Nye regler for flere infeksjonsfokus og for forurensede blodkulturer er vedtatt. Neste kjøring venter på et tilleggsuttrekk.",
+  "status": "Studien er presentert for infeksjonsmedisinere og mikrobiologer i regionen. Foreløpige tall fra analyserommet er gjennomgått internt, og gjennomgangen viste at opplysninger om vasopressor mangler i uttrekket. Det er bedt om et tilleggsuttrekk. Regelsettet er i mellomtiden ryddet: ny regel for pasienter med flere infeksjonsfokus, og en definisjon av ekte bakteriemi som følger publisert praksis. Ingen ny kjøring gjøres før tilleggsuttrekket og de siste eldre retningslinjetekstene er på plass. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -16,12 +16,12 @@
     {
       "navn": "Definisjoner og regler",
       "status": "pagar",
-      "tekst": "Dagens utgave av retningslinjen er ferdig bygget; eldre utgaver bygges inn"
+      "tekst": "Eldre utgaver bygget for endokarditt, febril nøytropeni og meningitt; nye regler for flere fokus og forurensede kulturer"
     },
     {
       "navn": "Analyseverktøy",
       "status": "pagar",
-      "tekst": "Utvidet etter metodegjennomgang; ny pakke kjørt i analyserommet"
+      "tekst": "Kjørt to ganger på det fulle uttrekket; neste versjon venter på tilleggsuttrekk"
     },
     {
       "navn": "Testuttrekk",
@@ -31,7 +31,7 @@
     {
       "navn": "Fullt uttrekk",
       "status": "pagar",
-      "tekst": "Mottatt og kartlagt; analyseverktøyet er kjørt på det"
+      "tekst": "Mottatt og kjørt; tilleggsuttrekk av vasopressor er bestilt"
     },
     {
       "navn": "Analyse",
@@ -46,16 +46,16 @@
   ],
   "steg": [
     {
-      "gruppe": "pagar",
-      "tittel": "Ny prøving av valideringsverktøyet",
-      "hvem": "Prosjektleder",
-      "tekst": "Verktøyet viser nå det reglene bruker: alvorlighetsnivå, når kreatininsvarene forelå, og hva som var kjent før oppholdet. Det prøves på reelle data når første kjøring av analyseverktøyet er gjennomgått."
-    },
-    {
       "gruppe": "bidra",
       "tittel": "Faglig gjennomgang av reglene for optimal behandling",
       "hvem": "Infeksjonsmedisiner eller klinisk mikrobiolog",
-      "tekst": "Regelfilene oversetter retningslinjen «Antibiotika i sykehus» til regler per agens, fokus, resistens, nyrefunksjon og allergi. De trenger et kritisk blikk fra noen som ikke har skrevet dem."
+      "tekst": "Regelfilene oversetter retningslinjen «Antibiotika i sykehus» til regler per agens, fokus, resistens, nyrefunksjon og allergi. De trenger et kritisk blikk fra noen som ikke har skrevet dem. Et skriv som beskriver studien, reglene og punktene vi særlig ønsker innspill på, er under ferdigstilling og sendes til dem som vil bidra."
+    },
+    {
+      "gruppe": "bidra",
+      "tittel": "Superbrukere til valideringsverktøyet",
+      "hvem": "Infeksjonsmedisiner eller klinisk mikrobiolog",
+      "tekst": "Vi trenger to kolleger som vil være med på å utforme og prøve verktøyet før de øvrige vurdererne slipper til. Vurdererne meldes inn til REK og får tilgang til analyserommet."
     },
     {
       "gruppe": "bidra",
@@ -73,13 +73,13 @@
       "gruppe": "venter",
       "tittel": "Tidligere versjoner av retningslinjen",
       "hvem": "Helsedirektoratet",
-      "tekst": "Helsedirektoratet har ikke pålitelig versjonshistorikk for retningslinjen. Vi har sendt en prioritert liste over åtte anbefalinger der vi trenger teksten slik den sto før endringen, med pneumoni og endokarditt først."
+      "tekst": "Helsedirektoratet har sendt fagnettverkets arbeidsdokumenter for de tidligere utgavene, og reglene for pneumoni, KOLS-forverring, endokarditt, febril nøytropeni og meningitt er bygget på dem. Vi har spurt om sju anbefalinger som gjenstår, blant annet sykehuservervet pneumoni og protese- og implantatinfeksjon."
     },
     {
       "gruppe": "pagar",
       "tittel": "Verktøy for klinisk validering",
       "hvem": "Prosjektleder",
-      "tekst": "En pilot er laget og prøvd på syntetiske data. Vurdereren ser først pasienten og første behandling uten mikrobe og resistens, deretter hele forløpet, og krysser av for om hvert regime var virkende og optimalt. I første runde vises regelmotorens vurdering etterpå, slik at uenighet kan begrunnes. Sykehus og datoer vises ikke."
+      "tekst": "Verktøyet er en lokal nettside i analyserommet. Vurdereren ser først pasienten og første behandling uten mikrobe og resistens, deretter hele forløpet, og krysser av for om hvert regime var virkende og optimalt. Planen er at flest mulig forløp vurderes av to uavhengige vurderere, med overlapp mellom dem. Fordelingen av forløp mellom vurdererne gjenstår å bygge. Sykehus og datoer vises ikke."
     },
     {
       "gruppe": "senere",
@@ -88,10 +88,10 @@
       "tekst": "Definisjonsbeslutningene skrives inn i protokollen, og endringen meldes til REK der det kreves."
     },
     {
-      "gruppe": "pagar",
-      "tittel": "Gjennomgang av eksporten fra analyserommet",
+      "gruppe": "venter",
+      "tittel": "Neste kjøring i analyserommet",
       "hvem": "Prosjektleder",
-      "tekst": "Den nye pakken er kjørt på det fulle uttrekket. Tallene på gruppenivå kontrolleres for små celler og leses gjennom før de tas ut. Etterpå oppdateres presentasjonene, og eventuelle feil i regelfilene rettes. Hovedanalysen kommer først når regelsettet er validert."
+      "tekst": "To kjøringer på det fulle uttrekket er gjennomgått. Endringene i regelsettet og ønskene til neste analyserunde samles opp, og ingen ny versjon går inn i analyserommet før tilleggsuttrekket av vasopressor og de siste eldre retningslinjetekstene er kommet. Hovedanalysen kommer først når regelsettet er validert."
     },
     {
       "gruppe": "pagar",
@@ -101,9 +101,9 @@
     },
     {
       "gruppe": "venter",
-      "tittel": "Siste avklaring om legemiddeltabellen",
+      "tittel": "Tilleggsuttrekk av vasopressor",
       "hvem": "Helseplattformen",
-      "tekst": "Uttrekket henter legemidler etter ATC-kode. Vi har bedt om en kontroll av at infusjoner og andre tilberedninger uten slik kode ikke faller ut, siden tid til behandling regnes fra de første dosene."
+      "tekst": "Gjennomgangen viste at noradrenalin og vasopressin i praksis mangler i legemiddeluttrekket. Uten dem kan septisk sjokk ikke bestemmes ut fra behandlingen. Vi har bedt om et tilleggsuttrekk med dose og start- og stopptid. Legemidlene er dekket av REK-godkjenningen."
     },
     {
       "gruppe": "venter",
@@ -113,6 +113,19 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-08",
+      "tittel": "Hva gjør vi når pasienten har flere infeksjonsfokus?",
+      "merke": "Regler",
+      "tekst": [
+        "I dag ble studien presentert for infeksjonsmedisinere og mikrobiologer i regionen. Mottakelsen var god, og flere vil være med på den faglige gjennomgangen av reglene. Skrivet de får til gjennomgang, er lest gjennom avsnitt for avsnitt, og de første delene er ferdige.",
+        "Tallene fra de to siste kjøringene i analyserommet er gjennomgått internt. Det viktigste funnet gjaldt dataene, ikke pasientene: noradrenalin og vasopressin mangler i praksis i legemiddeluttrekket. Septisk sjokk kan dermed ikke bestemmes ut fra behandlingen slik Sepsis-3 krever. Inntil et tilleggsuttrekk er på plass, bruker analysene diagnosekoden for septisk sjokk. Sammenligningene mellom helseforetakene er nå justert for forskjeller mellom pasientene.",
+        "Mange pasienter har diagnosekoder for mer enn ett infeksjonsfokus, for eksempel både lunge og urinveier. Til nå har en fast rangering avgjort hvilket fokus som gjaldt. Den er tatt bort. Første behandling godkjennes når regimet følger anbefalingen for minst ett av fokusene. For optimal behandling gjelder hovedanalysen bare forløp med fokus i ett organsystem. Forløp med fokus i flere organsystemer rapporteres for seg, og en sensitivitetsanalyse tar dem med og krever at behandlingen passer for alle fokusene. Disse pasientene er trolig sykere enn de andre, og det må tas med i tolkningen.",
+        "Definisjonen av ekte bakteriemi er lagt om, slik at den følger det andre studier bruker. Vi hadde tre nivåer av krav, og mellomnivået fantes ikke i noen publisert kilde. Nå er det to. For sykdomsfremkallende bakterier holder én positiv flaske. For bakterier som vanligvis er forurensning fra hud, kreves funn i to separate blodkultursett innen 48 timer. Listen over slike bakterier følger den amerikanske NHSN-listen, med noen få begrunnede avvik, blant annet regnes Staphylococcus lugdunensis som sykdomsfremkallende. Den smalere europeiske listen fra ECDC brukes i en sensitivitetsanalyse.",
+        "En rekke mindre regelspørsmål er avgjort. Soppmidler og antibakterielle midler vurderes hver for seg. Sjeldne mikrober uten egen anbefaling rangeres etter prinsipp og telles opp, slik at de kan gås gjennom manuelt hvis de blir mange. Forløp der ingen av de rangerte regimene var mulige, får en egen kategori i stedet for å telle som ikke optimale. De eldre utgavene av retningslinjen er bygget for endokarditt, febril nøytropeni og meningitt.",
+        "Ingen ny versjon går inn i analyserommet før to svar er kommet: tilleggsuttrekket av vasopressor, og de sju eldre anbefalingene vi har spurt Helsedirektoratet om. Endringene og ønskene til neste analyserunde samles opp så lenge. Ingen resultater legges ut her."
+      ]
+    },
     {
       "dato": "2026-12-07",
       "tittel": "Når virker behandlingen, og når er pasienten bare friskere?",
