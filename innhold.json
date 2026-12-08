@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-08T15:30",
+  "oppdatert": "2026-12-08T15:40",
   "melding": "Studien er presentert for fagmiljøet. Nye regler for flere infeksjonsfokus og for forurensede blodkulturer er vedtatt. Neste kjøring venter på et tilleggsuttrekk.",
   "status": "Studien er presentert for infeksjonsmedisinere og mikrobiologer i regionen. Foreløpige tall fra analyserommet er gjennomgått internt, og gjennomgangen viste at opplysninger om vasopressor mangler i uttrekket. Det er bedt om et tilleggsuttrekk. Regelsettet er i mellomtiden ryddet: ny regel for pasienter med flere infeksjonsfokus, og en definisjon av ekte bakteriemi som følger publisert praksis. Ingen ny kjøring gjøres før tilleggsuttrekket og de siste eldre retningslinjetekstene er på plass. Ingen resultater legges ut her.",
   "faser": [
@@ -110,6 +110,12 @@
       "tittel": "Informasjon til pasientene ved de andre foretakene",
       "hvem": "St. Olavs hospital og Helse Nord-Trøndelag",
       "tekst": "Helse Møre og Romsdal og Helse Nord-Trøndelag har publisert informasjonen på sine nettsider. St. Olavs hospital gjenstår."
+    },
+    {
+      "gruppe": "senere",
+      "tittel": "Spørreundersøkelse om rådgivning fra mikrobiologene",
+      "hvem": "Prosjektleder",
+      "tekst": "En kort spørreundersøkelse i KoboToolbox til alle mikrobiologer ved laboratoriene i regionen. Den kartlegger hvor grundig det gis råd ved positive blodkulturer, om rådene følges opp når resistensbestemmelsen er ferdig, og om vanskelige tilfeller drøftes med infeksjonsmedisiner."
     }
   ],
   "innlegg": [
@@ -121,8 +127,9 @@
         "I dag ble studien presentert for infeksjonsmedisinere og mikrobiologer i regionen. Mottakelsen var god, og flere vil være med på den faglige gjennomgangen av reglene. Skrivet de får til gjennomgang, er lest gjennom avsnitt for avsnitt, og de første delene er ferdige.",
         "Tallene fra de to siste kjøringene i analyserommet er gjennomgått internt. Det viktigste funnet gjaldt dataene, ikke pasientene: noradrenalin og vasopressin mangler i praksis i legemiddeluttrekket. Septisk sjokk kan dermed ikke bestemmes ut fra behandlingen slik Sepsis-3 krever. Inntil et tilleggsuttrekk er på plass, bruker analysene diagnosekoden for septisk sjokk. Sammenligningene mellom helseforetakene er nå justert for forskjeller mellom pasientene.",
         "Mange pasienter har diagnosekoder for mer enn ett infeksjonsfokus, for eksempel både lunge og urinveier. Til nå har en fast rangering avgjort hvilket fokus som gjaldt. Den er tatt bort. Første behandling godkjennes når regimet følger anbefalingen for minst ett av fokusene. For optimal behandling gjelder hovedanalysen bare forløp med fokus i ett organsystem. Forløp med fokus i flere organsystemer rapporteres for seg, og en sensitivitetsanalyse tar dem med og krever at behandlingen passer for alle fokusene. Disse pasientene er trolig sykere enn de andre, og det må tas med i tolkningen.",
-        "Definisjonen av ekte bakteriemi er lagt om, slik at den følger det andre studier bruker. Vi hadde tre nivåer av krav, og mellomnivået fantes ikke i noen publisert kilde. Nå er det to. For sykdomsfremkallende bakterier holder én positiv flaske. For bakterier som vanligvis er forurensning fra hud, kreves funn i to separate blodkultursett innen 48 timer. Listen over slike bakterier følger den amerikanske NHSN-listen, med noen få begrunnede avvik, blant annet regnes Staphylococcus lugdunensis som sykdomsfremkallende. Den smalere europeiske listen fra ECDC brukes i en sensitivitetsanalyse.",
+        "Definisjonen av ekte bakteriemi er lagt om, slik at den følger det andre studier bruker. Vi hadde tre nivåer av krav, og mellomnivået fantes ikke i noen publisert kilde. Nå er det to. For sykdomsfremkallende bakterier holder én positiv flaske. For bakterier som vanligvis er forurensning fra hud, kreves funn i to separate blodkultursett innen 48 timer. Listen over slike bakterier følger den amerikanske NHSN-listen, med noen få begrunnede avvik, blant annet regnes Staphylococcus lugdunensis som sykdomsfremkallende. Den smalere europeiske listen fra ECDC brukes i en sensitivitetsanalyse. Den offisielle NHSN-listen er hentet, og kodingen kontrolleres mot den.",
         "En rekke mindre regelspørsmål er avgjort. Soppmidler og antibakterielle midler vurderes hver for seg. Sjeldne mikrober uten egen anbefaling rangeres etter prinsipp og telles opp, slik at de kan gås gjennom manuelt hvis de blir mange. Forløp der ingen av de rangerte regimene var mulige, får en egen kategori i stedet for å telle som ikke optimale. De eldre utgavene av retningslinjen er bygget for endokarditt, febril nøytropeni og meningitt.",
+        "Et nytt delprosjekt er også planlagt: en spørreundersøkelse til mikrobiologene ved laboratoriene om hvordan de gir råd til klinikere ved positive blodkulturer. Hver mikrobiolog svarer for seg på hvor grundig rådene er, om de følger opp når resistensbestemmelsen er ferdig, og om vanskelige tilfeller drøftes med infeksjonsmedisiner. Svarene skal hjelpe oss å forstå forskjeller i tid til optimal behandling.",
         "Ingen ny versjon går inn i analyserommet før to svar er kommet: tilleggsuttrekket av vasopressor, og de sju eldre anbefalingene vi har spurt Helsedirektoratet om. Endringene og ønskene til neste analyserunde samles opp så lenge. Ingen resultater legges ut her."
       ]
     },
