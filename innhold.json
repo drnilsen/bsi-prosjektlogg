@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-09T17:45",
+  "oppdatert": "2026-12-09T17:50",
   "melding": "Skrivet om studien er sendt til kollegene. Meld interesse innen 20. desember, og gi innspill innen 8. januar.",
-  "status": "Skrivet som beskriver studien og reglene, er sendt til infeksjonsmedisinere og mikrobiologer i regionen, med frist 20. desember for å melde interesse og 8. januar for faglige innspill. Reglene er forenklet: samme regel for flere infeksjonsfokus i begge behandlingsmålene, og septisk sjokk etter Sepsis-3 alene. Tilleggsuttrekket av legemidler er spesifisert og bestilt. Ingen ny kjøring gjøres før det og de siste eldre retningslinjetekstene er på plass. Ingen resultater legges ut her.",
+  "status": "Skrivet som beskriver studien og reglene, er sendt til infeksjonsmedisinere og mikrobiologer i regionen, med frist 20. desember for å melde interesse og 8. januar for faglige innspill. Reglene er forenklet: samme regel for flere infeksjonsfokus i begge behandlingsmålene, og septisk sjokk etter Sepsis-3 alene. Helseplattformen har svart på spørsmålet om de manglende legemidlene, og tilleggsuttrekket er på vei, så vi har snart alt. Ingen ny kjøring gjøres før det og de siste eldre retningslinjetekstene er på plass. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -109,7 +109,7 @@
       "gruppe": "venter",
       "tittel": "Tilleggsuttrekk av legemidler uten ATC-kode",
       "hvem": "Helseplattformen",
-      "tekst": "Uttrekket henter legemidler etter ATC-kode, og ferdigblandede infusjoner har ikke slik kode. Derfor falt noradrenalin, vasopressin og enkelte ferdigblandede antibiotika ut. Vi har sendt en liste over legemidlene og kolonnene vi trenger, og spørringen kjøres hos Helseplattformen. Legemidlene er dekket av REK-godkjenningen."
+      "tekst": "Helseplattformen har svart og funnet forklaringen: uttrekket henter legemidler etter ATC-kode, og ferdigblandede infusjoner har ikke slik kode. Derfor falt noradrenalin, vasopressin og enkelte ferdigblandede antibiotika ut. Vi har sendt listen over legemidlene og kolonnene vi trenger, spørringen kjøres nå, og vi har snart alt. Legemidlene er dekket av REK-godkjenningen."
     },
     {
       "gruppe": "venter",
@@ -135,7 +135,7 @@
         "Skrivet ble gjort ferdig avsnitt for avsnitt, og gjennomgangen førte til flere forenklinger. Regelen for flere infeksjonsfokus fra i går er endret, slik at den er lik for første behandling og for optimal behandling. Vi skiller nå mellom fokus, som er den eksakte infeksjonsdiagnosen, og organsystemet fokuset hører til. Hovedanalysen gjelder forløp med infeksjon i ett organsystem. Forløp med infeksjon i flere organsystemer tas med i en sensitivitetsanalyse, der behandlingen vurderes mot hvert organsystem og den dårligste vurderingen gjelder.",
         "Septisk sjokk defineres nå bare etter Sepsis-3, altså vedvarende vasopressor sammen med laktat over 2. Diagnosekoden for septisk sjokk brukes ikke i analysene, fordi den brukes ulikt, og den får heller ingen egen sensitivitetsanalyse. Målet er færrest mulig regelvarianter. For virkende behandling teller både S og I i resistensbestemmelsen, uten krav til dose, og andelen forløp som hviler på et I-svar, rapporteres.",
         "Skrivet er tydeligere på at de to behandlingsmålene er av ulik art. Første behandling måles strengt mot retningslinjens anbefaling. Optimal behandling er det smaleste regimet retningslinjen anbefaler når den har en anbefaling for målrettet behandling. Ellers bygger vurderingen på faglig skjønn. Forløp der vurderingen hviler på skjønn, skal merkes, og i morgen går vi gjennom rangeringen rad for rad for å avgjøre hva som bygger på retningslinjen og hva som er skjønn.",
-        "Tilleggsuttrekket av legemidler er nå spesifisert. Ferdigblandede infusjoner har ikke ATC-kode og kom derfor ikke med i uttrekket. Det gjelder vasopressorene og enkelte antibiotika. Listen over legemidlene og kolonnene vi trenger, er sendt til Helseplattformen.",
+        "Vi har fått svar fra Helseplattformen om legemidlene som manglet i uttrekket. Forklaringen er enkel: ferdigblandede infusjoner har ikke ATC-kode og kom derfor ikke med. Det gjelder vasopressorene og enkelte antibiotika. Vi har sendt listen over legemidlene og kolonnene vi trenger, spørringen kjøres nå, og vi har snart alt.",
         "Det er også bygget en egen kartlegging av forløpene der pasienten aldri får virkende behandling. De sorteres etter mulig forklaring, og en større andel av dem trekkes ut til den manuelle valideringen. Ingen ny versjon går inn i analyserommet før tilleggsuttrekket og svaret fra Helsedirektoratet er kommet. Ingen resultater legges ut her."
       ]
     },
