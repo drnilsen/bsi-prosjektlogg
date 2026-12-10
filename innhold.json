@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-09T17:50",
-  "melding": "Skrivet om studien er sendt til kollegene. Meld interesse innen 20. desember, og gi innspill innen 8. januar.",
-  "status": "Skrivet som beskriver studien og reglene, er sendt til infeksjonsmedisinere og mikrobiologer i regionen, med frist 20. desember for å melde interesse og 8. januar for faglige innspill. Reglene er forenklet: samme regel for flere infeksjonsfokus i begge behandlingsmålene, og septisk sjokk etter Sepsis-3 alene. Helseplattformen har svart på spørsmålet om de manglende legemidlene, og tilleggsuttrekket er på vei, så vi har snart alt. Ingen ny kjøring gjøres før det og de siste eldre retningslinjetekstene er på plass. Ingen resultater legges ut her.",
+  "oppdatert": "2026-12-10T15:00",
+  "melding": "Det korrigerte uttrekket er mottatt og kjørt. Septisk sjokk kan nå bestemmes etter Sepsis-3. Arbeidet tas opp igjen neste uke.",
+  "status": "Det korrigerte uttrekket fra Helseplattformen er mottatt, med vasopressorene og de andre legemidlene uten ATC-kode. Analyseverktøyet er kjørt på det, og septisk sjokk bestemmes nå etter Sepsis-3 slik planen var. Tallene er gjennomgått internt, og en tilleggspakke med flere analyser er klar til neste kjøring. Arbeidet tas opp igjen neste uke. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -21,7 +21,7 @@
     {
       "navn": "Analyseverktøy",
       "status": "pagar",
-      "tekst": "Kjørt to ganger på det fulle uttrekket; neste versjon venter på tilleggsuttrekk"
+      "tekst": "Kjørt på det korrigerte uttrekket; tilleggspakke klar til neste kjøring"
     },
     {
       "navn": "Testuttrekk",
@@ -31,7 +31,7 @@
     {
       "navn": "Fullt uttrekk",
       "status": "pagar",
-      "tekst": "Mottatt og kjørt; tilleggsuttrekk av legemidler uten ATC-kode er bestilt"
+      "tekst": "Korrigert uttrekk med alle legemidler mottatt 10. desember og kjørt"
     },
     {
       "navn": "Analyse",
@@ -94,10 +94,10 @@
       "tekst": "Definisjonsbeslutningene skrives inn i protokollen, og endringen meldes til REK der det kreves."
     },
     {
-      "gruppe": "venter",
+      "gruppe": "pagar",
       "tittel": "Neste kjøring i analyserommet",
       "hvem": "Prosjektleder",
-      "tekst": "To kjøringer på det fulle uttrekket er gjennomgått. Endringene i regelsettet og ønskene til neste analyserunde samles opp, og ingen ny versjon går inn i analyserommet før tilleggsuttrekket av legemidler og de siste eldre retningslinjetekstene er kommet. Hovedanalysen kommer først når regelsettet er validert."
+      "tekst": "Analyseverktøyet er kjørt på det korrigerte uttrekket, og tallene er gjennomgått internt. En tilleggspakke er klar: den ser på om betydningen av tidlig virkende behandling er ulik for ulike grupper av mikrober, og strammer inn skjermingen av små tall. Den kjøres neste uke. Bare analyseskriptet må kjøres på nytt, ikke datamodellen. Hovedanalysen kommer først når regelsettet er validert."
     },
     {
       "gruppe": "pagar",
@@ -107,9 +107,9 @@
     },
     {
       "gruppe": "venter",
-      "tittel": "Tilleggsuttrekk av legemidler uten ATC-kode",
+      "tittel": "Oppdaterte dødsdatoer",
       "hvem": "Helseplattformen",
-      "tekst": "Helseplattformen har svart og funnet forklaringen: uttrekket henter legemidler etter ATC-kode, og ferdigblandede infusjoner har ikke slik kode. Derfor falt noradrenalin, vasopressin og enkelte ferdigblandede antibiotika ut. Vi har sendt listen over legemidlene og kolonnene vi trenger, spørringen kjøres nå, og vi har snart alt. Legemidlene er dekket av REK-godkjenningen."
+      "tekst": "En ny fil med dødsdatoer leveres i slutten av februar 2027, slik at alle pasientene får full oppfølgingstid før hovedanalysen."
     },
     {
       "gruppe": "venter",
@@ -125,6 +125,19 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-10",
+      "tittel": "Alle legemidlene er på plass",
+      "merke": "Data",
+      "tekst": [
+        "I dag kom det korrigerte uttrekket fra Helseplattformen. Det inneholder nå vasopressorene og de ferdigblandede antibiotikaene som manglet fordi de ikke har ATC-kode. I tillegg har vi fått en egen fil med infusjonene, med start- og stopptid. Takk til Helseplattformen for rask levering.",
+        "Analyseverktøyet ble bygget om for det nye formatet og kjørt samme dag. Legemidlene uten ATC-kode får nå riktig kode når dataene leses inn. Septisk sjokk kan dermed bestemmes etter Sepsis-3, med vedvarende vasopressor og laktat over 2, slik planen har vært hele tiden. Vasopressorbruken regnes på to uavhengige måter fra de to filene, og de stemmer godt overens. Administrasjonene i den vanlige legemiddelfilen brukes som hovedkilde, fordi stopptidene i infusjonsfilen delvis er anslått.",
+        "Den viktigste lærdommen er hvor mye fullstendige data betyr. Da de manglende antibiotikaene kom med, endret flere av de foreløpige tallene seg merkbart. Det som så ut som forsinket eller manglende behandling, var i en del tilfeller behandling som bare ikke var kommet med i uttrekket. Foreløpige tall må derfor leses som nettopp foreløpige, og vi legger fortsatt ingen resultater ut her.",
+        "Kjøringen inneholdt også ønskene som er samlet opp den siste uken: trinnvis justering i sammenligningen mellom helseforetakene, tid til både første og endelig resistenssvar, laboratorienes organisering, hvor raskt behandlingen endres etter at svaret foreligger, kontrollblodkultur ved infeksjon med gule stafylokokker, og andelen forløp der virkende behandling hviler på et I-svar.",
+        "En tilleggspakke er laget, men ikke kjørt. Den undersøker om betydningen av tidlig virkende behandling er ulik for ulike grupper av mikrober, og retter tre steder der små tall kunne regnes ut fra summer. En ny fil med dødsdatoer kommer i slutten av februar, slik at alle får full oppfølgingstid.",
+        "Arbeidet tas opp igjen neste uke, med tilleggspakken og gjennomgangen av hva i rangeringen av optimal behandling som bygger på retningslinjen og hva som er skjønn."
+      ]
+    },
     {
       "dato": "2026-12-09",
       "tittel": "Skrivet er sendt, og reglene er blitt enklere",
