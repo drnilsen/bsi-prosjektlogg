@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-10T18:35",
-  "melding": "Det korrigerte uttrekket er mottatt, og begge dagens pakker er kjørt. Neste steg er en nærmere undersøkelse av forløpene der pasienten aldri får virkende behandling.",
-  "status": "Det korrigerte uttrekket fra Helseplattformen er mottatt, med vasopressorene og de andre legemidlene uten ATC-kode. Analyseverktøyet er kjørt på det, også tilleggspakken, og septisk sjokk bestemmes nå etter Sepsis-3 slik planen var. Tallene er gjennomgått internt. Neste steg er å undersøke nærmere forløpene der pasienten aldri får virkende behandling. Arbeidet tas opp igjen neste uke. Ingen resultater legges ut her.",
+  "oppdatert": "2026-12-10T19:20",
+  "melding": "Det korrigerte uttrekket er mottatt og kjørt. En ny pakke er klar: den ser på aldri virkende behandling og på hva som påvirker sammenligningen mellom helseforetakene.",
+  "status": "Det korrigerte uttrekket fra Helseplattformen er mottatt, med vasopressorene og de andre legemidlene uten ATC-kode. Analyseverktøyet er kjørt på det, også tilleggspakken, og septisk sjokk bestemmes nå etter Sepsis-3 slik planen var. Tallene er gjennomgått internt. En ny pakke er laget, men ikke kjørt. Den undersøker forløpene der pasienten aldri får virkende behandling, og hva som påvirker sammenligningen mellom helseforetakene. Arbeidet tas opp igjen neste uke. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -21,7 +21,7 @@
     {
       "navn": "Analyseverktøy",
       "status": "pagar",
-      "tekst": "Kjørt på det korrigerte uttrekket, med tilleggspakken; nye undersøkelser bygges"
+      "tekst": "Kjørt på det korrigerte uttrekket; ny pakke med flere undersøkelser klar til kjøring"
     },
     {
       "navn": "Testuttrekk",
@@ -97,7 +97,13 @@
       "gruppe": "pagar",
       "tittel": "Forløp der pasienten aldri får virkende behandling",
       "hvem": "Prosjektleder",
-      "tekst": "Begge pakkene er kjørt på det korrigerte uttrekket, og tallene er gjennomgått internt. Neste steg er å undersøke nærmere forløpene der pasienten aldri får virkende behandling, med det som finnes i dataene vi har: tid fra siste antibiotikadose, utskrivning til sykehjem eller annen institusjon, om behandlingen ble endret etter at svaret kom, og alvorlig sykdom uten intensivopphold. Dette bygges inn i neste pakke. Hovedanalysen kommer først når regelsettet er validert."
+      "tekst": "Undersøkelsen er bygget inn i en ny pakke som er klar til kjøring. Den bruker det som finnes i dataene vi har: tid fra siste antibiotikadose, utskrivning til sykehjem eller annen institusjon, om behandlingen ble endret eller stanset etter at svaret kom, og alvorlig sykdom uten intensivopphold. Grensene for hva som regnes som sykehjem, alvorlig syk og stanset behandling er foreløpige og skal godkjennes før kjøringen."
+    },
+    {
+      "gruppe": "pagar",
+      "tittel": "Hva påvirker sammenligningen mellom helseforetakene?",
+      "hvem": "Prosjektleder",
+      "tekst": "Sammenligningen av dødelighet mellom helseforetakene avhenger av hva det justeres for. Den nye pakken ser på hvor ofte laktat måles og hvilke nivåer som måles ved hvert foretak, modeller med og uten laktat, og helg og år hver for seg. I tillegg ses dødelighet blant pasienter med septisk sjokk og etter type første antibiotikaregime. Målet er å skille forskjeller i registrering og måling fra forskjeller mellom pasientene og i behandlingen."
     },
     {
       "gruppe": "pagar",
@@ -135,7 +141,9 @@
         "Den viktigste lærdommen er hvor mye fullstendige data betyr. Da de manglende antibiotikaene kom med, endret flere av de foreløpige tallene seg merkbart. Det som så ut som forsinket eller manglende behandling, var i en del tilfeller behandling som bare ikke var kommet med i uttrekket. Foreløpige tall må derfor leses som nettopp foreløpige, og vi legger fortsatt ingen resultater ut her.",
         "Kjøringen inneholdt også ønskene som er samlet opp den siste uken: trinnvis justering i sammenligningen mellom helseforetakene, tid til både første og endelig resistenssvar, laboratorienes organisering, hvor raskt behandlingen endres etter at svaret foreligger, kontrollblodkultur ved infeksjon med gule stafylokokker, og andelen forløp der virkende behandling hviler på et I-svar.",
         "En tilleggspakke ble laget og kjørt samme kveld. Den undersøker om betydningen av tidlig virkende behandling er ulik for ulike grupper av mikrober, med en utvidet justering for hvor syke pasientene var, og retter tre steder der små tall kunne regnes ut fra summer. En ny fil med dødsdatoer kommer i slutten av februar, slik at alle får full oppfølgingstid.",
-        "Neste steg er å se nærmere på forløpene der pasienten aldri får virkende behandling. Vi vil forstå hvem de er, med det som finnes i dataene: når antibiotika ble avsluttet, om pasienten ble utskrevet til sykehjem, og om behandlingen ble endret da svaret kom. Arbeidet tas opp igjen neste uke, sammen med gjennomgangen av hva i rangeringen av optimal behandling som bygger på retningslinjen og hva som er skjønn."
+        "På kvelden ble enda en pakke laget, klar til kjøring. Den ser nærmere på forløpene der pasienten aldri får virkende behandling. Vi vil forstå hvem de er, med det som finnes i dataene: når antibiotika ble avsluttet, om pasienten ble utskrevet til sykehjem, og om behandlingen ble endret da svaret kom. Grensene for disse kategoriene er foreløpige og skal godkjennes først.",
+        "Pakken undersøker også hva som påvirker sammenligningen mellom helseforetakene. Laktat måles ikke like ofte overalt, og en justering for laktat kan derfor virke ulikt. Modellene kjøres med og uten laktat, og helg og år ses hver for seg. Dødelighet blant pasienter med septisk sjokk og etter type første antibiotikaregime er lagt til.",
+        "Arbeidet tas opp igjen neste uke, med denne pakken og gjennomgangen av hva i rangeringen av optimal behandling som bygger på retningslinjen og hva som er skjønn."
       ]
     },
     {
