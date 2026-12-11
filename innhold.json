@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-11T20:10",
+  "oppdatert": "2026-12-11T20:15",
   "melding": "Rangeringen av optimal behandling er gått gjennom rad for rad og merket som retningslinje eller skjønn. Valideringsverktøyet har fått nytt utseende.",
   "status": "Rangeringen av optimal behandling er gått gjennom rad for rad, og hver rad er merket med om den bygger på retningslinjen eller på faglig skjønn. Flere regler ble rettet underveis, og listen over hudbakterier er kontrollert mot originalkilden. Valideringsverktøyet har fått nytt utseende, og første behandling vurderes nå to ganger for hvert forløp. En oppdatert pakke er klar til full kjøring i analyserommet. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Ingen resultater legges ut her.",
   "faser": [
@@ -141,7 +141,7 @@
         "Gynekologiske og obstetriske infeksjoner er skilt ut som eget fokus og eget organsystem. De lå tidligere sammen med infeksjoner i buken.",
         "Listen over hudbakterier som krever funn i to blodkultursett, er kontrollert oppføring for oppføring mot originallisten fra NHSN. Hovedregelen stemte. Noen få arter som manglet, er lagt til, og fem sjeldne streptokokkarter som ikke står på listen, teller fra én flaske.",
         "Valideringsverktøyet har fått nytt utseende etter prøving: større skrift, tydeligere inndeling og rød eller oransje markering av det som bør få legen til å velge noe annet enn standardregimet, som allergi, nyresvikt, tidligere resistente funn, lavt blodtrykk og høyt laktat. Første behandling vurderes nå to ganger for hvert forløp. Først ser vurdereren pasienten uten fokusdiagnose og vurderer mot anbefalingen for sepsis med ukjent fokus. Deretter vises diagnosen, og behandlingen vurderes mot kapitlet for organsystemet. Slik ser vi også hvor mye diagnosekoden betyr for vurderingen.",
-        "Pakken til analyserommet er oppdatert. Den ser nå også på dødelighet etter hvor raskt virkende behandling ble gitt, med og uten septisk sjokk, og sammenligningen av første antibiotikaregime er justert for flere forhold. Grensene i undersøkelsen av forløpene der pasienten aldri får virkende behandling, er godkjent. Pakken krever full kjøring og tas neste uke. Ingen resultater legges ut her."
+        "Pakken til analyserommet er oppdatert. Den ser nå også på dødelighet etter hvor raskt virkende behandling ble gitt, med og uten septisk sjokk. Pasientene som aldri får virkende behandling i løpet av de første sju døgnene, er en egen gruppe der og blandes ikke med dem som får den sent. Sammenligningen av første antibiotikaregime er justert for flere forhold. Grensene i undersøkelsen av forløpene der pasienten aldri får virkende behandling, er godkjent. Pakken krever full kjøring og tas neste uke. Ingen resultater legges ut her."
       ]
     },
     {
