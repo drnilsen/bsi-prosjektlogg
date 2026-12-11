@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-10T19:20",
-  "melding": "Det korrigerte uttrekket er mottatt og kjørt. En ny pakke er klar: den ser på aldri virkende behandling og på hva som påvirker sammenligningen mellom helseforetakene.",
-  "status": "Det korrigerte uttrekket fra Helseplattformen er mottatt, med vasopressorene og de andre legemidlene uten ATC-kode. Analyseverktøyet er kjørt på det, også tilleggspakken, og septisk sjokk bestemmes nå etter Sepsis-3 slik planen var. Tallene er gjennomgått internt. En ny pakke er laget, men ikke kjørt. Den undersøker forløpene der pasienten aldri får virkende behandling, og hva som påvirker sammenligningen mellom helseforetakene. Arbeidet tas opp igjen neste uke. Ingen resultater legges ut her.",
+  "oppdatert": "2026-12-11T20:10",
+  "melding": "Rangeringen av optimal behandling er gått gjennom rad for rad og merket som retningslinje eller skjønn. Valideringsverktøyet har fått nytt utseende.",
+  "status": "Rangeringen av optimal behandling er gått gjennom rad for rad, og hver rad er merket med om den bygger på retningslinjen eller på faglig skjønn. Flere regler ble rettet underveis, og listen over hudbakterier er kontrollert mot originalkilden. Valideringsverktøyet har fått nytt utseende, og første behandling vurderes nå to ganger for hvert forløp. En oppdatert pakke er klar til full kjøring i analyserommet. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -16,12 +16,12 @@
     {
       "navn": "Definisjoner og regler",
       "status": "pagar",
-      "tekst": "Reglene er forenklet og sendt til kollegene for faglig gjennomgang; grunnlaget for rangeringen av optimal behandling gås gjennom"
+      "tekst": "Rangeringen av optimal behandling er merket som retningslinje eller skjønn; reglene er til faglig gjennomgang hos kollegene"
     },
     {
       "navn": "Analyseverktøy",
       "status": "pagar",
-      "tekst": "Kjørt på det korrigerte uttrekket; ny pakke med flere undersøkelser klar til kjøring"
+      "tekst": "Kjørt på det korrigerte uttrekket; oppdatert pakke klar til full kjøring"
     },
     {
       "navn": "Testuttrekk",
@@ -79,13 +79,13 @@
       "gruppe": "pagar",
       "tittel": "Retningslinje eller skjønn i rangeringen av optimal behandling",
       "hvem": "Prosjektleder",
-      "tekst": "Retningslinjen har ikke anbefaling for målrettet behandling av alle mikrober og fokus. Der den mangler, bygger rangeringen på prosjektgruppens faglige skjønn. Hver rad i rangeringen merkes med hva den bygger på, slik at andelen forløp der optimal behandling hviler på skjønn, kan rapporteres."
+      "tekst": "Gjennomgangen er ferdig. Hver rad i rangeringen er merket med om den bygger på retningslinjen eller på prosjektgruppens faglige skjønn, og om lag to av tre av de gjennomgåtte radene bygger på skjønn. Merkingen er bygget inn i regelsettet, slik at andelen forløp der optimal behandling hviler på skjønn, kan rapporteres etter neste kjøring. Radene som bygger på skjønn, er blant det vi særlig ønsker kollegenes vurdering av."
     },
     {
       "gruppe": "pagar",
       "tittel": "Verktøy for klinisk validering",
       "hvem": "Prosjektleder",
-      "tekst": "Verktøyet er en lokal nettside i analyserommet. Vurdereren ser først pasienten og første behandling uten mikrobe og resistens, deretter hele forløpet, og krysser av for om hvert regime var virkende og optimalt. Planen er at flest mulig forløp vurderes av to uavhengige vurderere, med overlapp mellom dem. Forløp der pasienten aldri fikk virkende behandling, trekkes oftere ut enn andre. Fordelingen av forløp mellom vurdererne gjenstår å bygge. Sykehus og datoer vises ikke."
+      "tekst": "Verktøyet er en lokal nettside i analyserommet og har fått nytt utseende, med større skrift, tydeligere inndeling og fargemarkering av opplysninger som bør påvirke antibiotikavalget. Første behandling vurderes to ganger for hvert forløp: først uten fokusdiagnose, mot anbefalingen for sepsis med ukjent fokus, og deretter med diagnosen, mot kapitlet for organsystemet. Så vises hele forløpet med mikrobe og resistens. Planen er at flest mulig forløp vurderes av to uavhengige vurderere. Fordelingen av forløp mellom vurdererne gjenstår å bygge. Sykehus og datoer vises ikke."
     },
     {
       "gruppe": "senere",
@@ -97,13 +97,13 @@
       "gruppe": "pagar",
       "tittel": "Forløp der pasienten aldri får virkende behandling",
       "hvem": "Prosjektleder",
-      "tekst": "Undersøkelsen er bygget inn i en ny pakke som er klar til kjøring. Den bruker det som finnes i dataene vi har: tid fra siste antibiotikadose, utskrivning til sykehjem eller annen institusjon, om behandlingen ble endret eller stanset etter at svaret kom, og alvorlig sykdom uten intensivopphold. Grensene for hva som regnes som sykehjem, alvorlig syk og stanset behandling er foreløpige og skal godkjennes før kjøringen."
+      "tekst": "Undersøkelsen ligger i pakken som er klar til full kjøring. Den bruker det som finnes i dataene vi har: tid fra siste antibiotikadose, utskrivning til sykehjem eller annen institusjon, om behandlingen ble endret eller stanset etter at svaret kom, og alvorlig sykdom uten intensivopphold. Grensene for kategoriene er godkjent, og tabellene er skjermet slik at små grupper slås sammen."
     },
     {
       "gruppe": "pagar",
       "tittel": "Hva påvirker sammenligningen mellom helseforetakene?",
       "hvem": "Prosjektleder",
-      "tekst": "Sammenligningen av dødelighet mellom helseforetakene avhenger av hva det justeres for. Den nye pakken ser på hvor ofte laktat måles og hvilke nivåer som måles ved hvert foretak, modeller med og uten laktat, og helg og år hver for seg. I tillegg ses dødelighet blant pasienter med septisk sjokk og etter type første antibiotikaregime. Målet er å skille forskjeller i registrering og måling fra forskjeller mellom pasientene og i behandlingen."
+      "tekst": "Sammenligningen av dødelighet mellom helseforetakene avhenger av hva det justeres for. Pakken ser på hvor ofte laktat og NEWS2 er registrert ved hvert foretak, modeller med og uten laktat, og helg og år hver for seg. I tillegg ses dødelighet etter hvor raskt virkende behandling ble gitt, blant pasienter med septisk sjokk, og etter type første antibiotikaregime. Målet er å skille forskjeller i registrering og måling fra forskjeller mellom pasientene og i behandlingen."
     },
     {
       "gruppe": "pagar",
@@ -131,6 +131,19 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-11",
+      "tittel": "Retningslinje eller skjønn, rad for rad",
+      "merke": "Regler",
+      "tekst": [
+        "I dag ble rangeringen av optimal behandling gått gjennom rad for rad. For hver kombinasjon av mikrobe og antibiotikum slo vi opp i retningslinjen og avgjorde om regelen bygger på en anbefaling der, eller på prosjektgruppens faglige skjønn. Om lag to av tre av de gjennomgåtte radene bygger på skjønn. Det er ikke overraskende, for retningslinjen handler mest om behandling før mikroben er kjent. Merkingen er nå bygget inn i regelsettet, slik at vi kan rapportere hvor stor andel av forløpene vurderingen av optimal behandling hviler på skjønn.",
+        "Gjennomgangen førte til flere rettelser. Ved gule stafylokokker regnes andre cefalosporiner som likestilt med cefazolin fram til retningslinjen ble endret i november 2025, og deretter bare cefazolin. Ved meningokokker er cefalosporin optimalt bare ved penicillinresistens eller allergi. Ved listeriameningitt regnes ampicillin alene som likeverdig. Penicillin og ampicillin teller aldri som virkende ved Moraxella, uansett resistenssvar. Ved Stenotrophomonas er trimetoprim-sulfa alene optimalt etter norsk tradisjon, og kombinasjonene i den amerikanske veiledningen fra IDSA godtas når de er gitt. Teikoplanin er tatt ut, og en feil i regelen for aminoglykosider ved to sjeldnere tarmbakterier er rettet.",
+        "Gynekologiske og obstetriske infeksjoner er skilt ut som eget fokus og eget organsystem. De lå tidligere sammen med infeksjoner i buken.",
+        "Listen over hudbakterier som krever funn i to blodkultursett, er kontrollert oppføring for oppføring mot originallisten fra NHSN. Hovedregelen stemte. Noen få arter som manglet, er lagt til, og fem sjeldne streptokokkarter som ikke står på listen, teller fra én flaske.",
+        "Valideringsverktøyet har fått nytt utseende etter prøving: større skrift, tydeligere inndeling og rød eller oransje markering av det som bør få legen til å velge noe annet enn standardregimet, som allergi, nyresvikt, tidligere resistente funn, lavt blodtrykk og høyt laktat. Første behandling vurderes nå to ganger for hvert forløp. Først ser vurdereren pasienten uten fokusdiagnose og vurderer mot anbefalingen for sepsis med ukjent fokus. Deretter vises diagnosen, og behandlingen vurderes mot kapitlet for organsystemet. Slik ser vi også hvor mye diagnosekoden betyr for vurderingen.",
+        "Pakken til analyserommet er oppdatert. Den ser nå også på dødelighet etter hvor raskt virkende behandling ble gitt, med og uten septisk sjokk, og sammenligningen av første antibiotikaregime er justert for flere forhold. Grensene i undersøkelsen av forløpene der pasienten aldri får virkende behandling, er godkjent. Pakken krever full kjøring og tas neste uke. Ingen resultater legges ut her."
+      ]
+    },
     {
       "dato": "2026-12-10",
       "tittel": "Alle legemidlene er på plass",
