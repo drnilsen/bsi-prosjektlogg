@@ -1,12 +1,12 @@
 {
-  "oppdatert": "2026-12-11T20:15",
-  "melding": "Rangeringen av optimal behandling er gått gjennom rad for rad og merket som retningslinje eller skjønn. Valideringsverktøyet har fått nytt utseende.",
-  "status": "Rangeringen av optimal behandling er gått gjennom rad for rad, og hver rad er merket med om den bygger på retningslinjen eller på faglig skjønn. Flere regler ble rettet underveis, og listen over hudbakterier er kontrollert mot originalkilden. Valideringsverktøyet har fått nytt utseende, og første behandling vurderes nå to ganger for hvert forløp. En oppdatert pakke er klar til full kjøring i analyserommet. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Ingen resultater legges ut her.",
+  "oppdatert": "2026-12-14T17:15",
+  "melding": "Nytt sekundært spørsmål: bredspektret behandling og mange skifter av regime. Vi forbereder også en endringsmelding til REK om flere laboratorieprøver.",
+  "status": "Den utvidede pakken er kjørt i analyserommet, og tallene er gjennomgått internt. Et nytt sekundært spørsmål er lagt til i analyseplanen: om unødig bredspektret behandling og mange skifter av antibiotikaregime henger sammen med utfallet. Analysen er bygget og prøvd på syntetiske data. Vi forbereder en endringsmelding til REK om flere laboratorieprøver, blant annet CRP. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
       "status": "ferdig",
-      "tekst": "REK, personvernvurdering og datatilgang"
+      "tekst": "REK, personvernvurdering og datatilgang; endringsmelding om flere laboratorieprøver forberedes"
     },
     {
       "navn": "Kartlegging av laboratoriene",
@@ -21,7 +21,7 @@
     {
       "navn": "Analyseverktøy",
       "status": "pagar",
-      "tekst": "Kjørt på det korrigerte uttrekket; oppdatert pakke klar til full kjøring"
+      "tekst": "Utvidet pakke kjørt 13. desember; analysen av regimeskifter er bygget og venter på neste kjøring"
     },
     {
       "navn": "Testuttrekk",
@@ -97,19 +97,31 @@
       "gruppe": "pagar",
       "tittel": "Forløp der pasienten aldri får virkende behandling",
       "hvem": "Prosjektleder",
-      "tekst": "Undersøkelsen ligger i pakken som er klar til full kjøring. Den bruker det som finnes i dataene vi har: tid fra siste antibiotikadose, utskrivning til sykehjem eller annen institusjon, om behandlingen ble endret eller stanset etter at svaret kom, og alvorlig sykdom uten intensivopphold. Grensene for kategoriene er godkjent, og tabellene er skjermet slik at små grupper slås sammen."
+      "tekst": "Undersøkelsen er kjørt, og tallene gjennomgås internt. Den bruker det som finnes i dataene vi har: tid fra siste antibiotikadose, utskrivning til sykehjem eller annen institusjon, om behandlingen ble endret eller stanset etter at svaret kom, og alvorlig sykdom uten intensivopphold. Opplysningen om hvor pasienten ble innlagt fra, viste seg å ikke fange opp sykehjem, så vi spør Helseplattformen om et eget felt for boform."
     },
     {
       "gruppe": "pagar",
       "tittel": "Hva påvirker sammenligningen mellom helseforetakene?",
       "hvem": "Prosjektleder",
-      "tekst": "Sammenligningen av dødelighet mellom helseforetakene avhenger av hva det justeres for. Pakken ser på hvor ofte laktat og NEWS2 er registrert ved hvert foretak, modeller med og uten laktat, og helg og år hver for seg. I tillegg ses dødelighet etter hvor raskt virkende behandling ble gitt, blant pasienter med septisk sjokk, og etter type første antibiotikaregime. Målet er å skille forskjeller i registrering og måling fra forskjeller mellom pasientene og i behandlingen."
+      "tekst": "Sammenligningen av dødelighet mellom helseforetakene avhenger av hva det justeres for. Den siste kjøringen så på hvor ofte laktat og NEWS2 er registrert ved hvert foretak, modeller med og uten laktat, helg og år, septisk sjokk og type første antibiotikaregime. Utfallet ses nå også med DOOR, en rangering som samler død, alvorlige hendelser og liggetid i ett mål. Tallene gjennomgås internt."
     },
     {
       "gruppe": "pagar",
       "tittel": "Er pasientene som får optimal behandling friskere?",
       "hvem": "Prosjektleder",
       "tekst": "Om pasienter som får optimal behandling, er friskere enn de andre, er en hypotese som skal testes, ikke noe vi antar. Gruppene sammenlignes på komorbiditet, NEWS2, septisk sjokk, antall diagnoser og liggetid før blodkulturen, og dødeligheten ses også blant dem som lever på dag 4. Dette er lagt inn i analyseverktøyet og leses når eksporten er gjennomgått."
+    },
+    {
+      "gruppe": "pagar",
+      "tittel": "Endringsmelding til REK og tilleggsuttrekk",
+      "hvem": "Prosjektleder",
+      "tekst": "Vi forbereder én samlet endringsmelding til REK om flere laboratorieprøver og opplysninger, blant annet CRP og prøvene som trengs for å regne SOFA-skår. Hva som skal med, er ikke avgjort. Uttrekket samkjøres i så fall med den nye dødsdatofilen i februar 2027."
+    },
+    {
+      "gruppe": "pagar",
+      "tittel": "Bredspektret behandling og mange skifter av regime",
+      "hvem": "Prosjektleder",
+      "tekst": "Et sekundært spørsmål i hovedartikkelen: henger unødig bredspektret behandling og mange skifter av antibiotikaregime sammen med dårligere utfall, eller er skiftene bare et tegn på et vanskelig forløp? Hvert skifte sorteres etter type, og analysen tar hensyn til hvor syk pasienten var døgnet før. Analysen er bygget og prøvd på syntetiske data. Definisjonene skal godkjennes før den kjøres på reelle data."
     },
     {
       "gruppe": "venter",
@@ -131,6 +143,19 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-14",
+      "tittel": "Mange skifter av antibiotika: årsak eller varsel?",
+      "merke": "Analyse",
+      "tekst": [
+        "Siden sist er den utvidede pakken kjørt i analyserommet, og tallene er gjennomgått internt. Kjøringen inneholdt blant annet en oversikt over hvilken behandling pasientene sto på seks timer etter blodkulturen, og hvorfor den i noen tilfeller ikke virket. Utfallet ses nå også med DOOR, en rangering som samler død, alvorlige hendelser og liggetid i ett mål.",
+        "I dag ble studien lagt fram for sepsisgruppa, sammen med tidligere arbeider om rådgivning fra mikrobiologer. Torsdag går en utvidet versjon som internundervisning for medisinsk avdeling.",
+        "Dagens faglige arbeid handlet om et nytt sekundært spørsmål. En del pasienter bytter antibiotikaregime flere ganger, og en del får bredere behandling enn mikroben krever. Spørsmålet er om dette henger sammen med dårligere utfall. Det er vanskelig å svare på, fordi et skifte kan bety helt ulike ting. Noen skifter retter opp en behandling som ikke virket. Noen snevrer inn når svaret foreligger. Andre gjøres fordi pasienten ikke blir bedre. Mange skifter kan altså være et varsel om et vanskelig forløp, og ikke en årsak til det.",
+        "Vi har gått gjennom litteraturen. Flere studier knytter bredere behandling ved oppstart til dårligere utfall, mens andre ikke finner noen forskjell. Vi fant ingen studie som har fulgt antall skifter gjennom forløpet ved bakteriemi. En studie av sykehuservervet pneumoni fra 2011, IMPACT-HAP, er et viktig holdepunkt for oss.",
+        "Analysen er derfor lagt opp for å skille de to forklaringene så godt dataene tillater. Hvert skifte sorteres etter type, og pasientens tilstand følges døgn for døgn med NEWS2, vasopressor og intensivopphold, slik at vi kan ta hensyn til hvor syk pasienten var da skiftet ble gjort. Alt er bygget og prøvd på syntetiske data. Spørsmålet formuleres som en hypotese, og definisjonene skal godkjennes før analysen kjøres på reelle data.",
+        "Arbeidet viste også hva vi mangler. CRP er ikke med i uttrekket, og det er heller ikke alle prøvene som trengs for å regne SOFA-skår. Vi forbereder derfor en samlet endringsmelding til REK. Vi spør også Helseplattformen om et felt for boform, fordi opplysningen om hvor pasienten ble innlagt fra, ikke fanger opp sykehjem. Ingen resultater legges ut her."
+      ]
+    },
     {
       "dato": "2026-12-11",
       "tittel": "Retningslinje eller skjønn, rad for rad",
