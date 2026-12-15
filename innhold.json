@@ -1,12 +1,12 @@
 {
-  "oppdatert": "2026-12-14T17:15",
-  "melding": "Nytt sekundært spørsmål: bredspektret behandling og mange skifter av regime. Vi forbereder også en endringsmelding til REK om flere laboratorieprøver.",
-  "status": "Den utvidede pakken er kjørt i analyserommet, og tallene er gjennomgått internt. Et nytt sekundært spørsmål er lagt til i analyseplanen: om unødig bredspektret behandling og mange skifter av antibiotikaregime henger sammen med utfallet. Analysen er bygget og prøvd på syntetiske data. Vi forbereder en endringsmelding til REK om flere laboratorieprøver, blant annet CRP. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Ingen resultater legges ut her.",
+  "oppdatert": "2026-12-15T11:50",
+  "melding": "Endringsmelding og ny protokoll er sendt til REK. Prosjektet tar juleferie og fortsetter i januar.",
+  "status": "Endringsmeldingen er sendt til REK sammen med protokoll versjon 2.1, som har med definisjonsbeslutningene fra desember. Den gjelder flere laboratorieprøver og opplysninger til et tilleggsuttrekk på nyåret. Helseplattformen tror det meste finnes strukturert, og variabellisten justeres når REK har svart. Planen er svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april og publisering tidlig høsten 2027. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Prosjektet tar nå juleferie. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
-      "status": "ferdig",
-      "tekst": "REK, personvernvurdering og datatilgang; endringsmelding om flere laboratorieprøver forberedes"
+      "status": "pagar",
+      "tekst": "REK, personvernvurdering og datatilgang er på plass; endringsmelding om tilleggsuttrekk sendt REK 15. desember"
     },
     {
       "navn": "Kartlegging av laboratoriene",
@@ -31,17 +31,17 @@
     {
       "navn": "Fullt uttrekk",
       "status": "pagar",
-      "tekst": "Korrigert uttrekk med alle legemidler mottatt 10. desember og kjørt"
+      "tekst": "Korrigert uttrekk mottatt og kjørt; tilleggsuttrekk planlagt i januar 2027"
     },
     {
       "navn": "Analyse",
       "status": "senere",
-      "tekst": "Tid til behandling og utfall"
+      "tekst": "Tid til behandling og utfall; ferdig mars–april 2027 etter planen"
     },
     {
       "navn": "Publisering",
       "status": "senere",
-      "tekst": "Artikkel og tilbakemelding til sykehusene"
+      "tekst": "Artikkel og tilbakemelding til sykehusene; tidlig høst 2027 etter planen"
     }
   ],
   "steg": [
@@ -88,12 +88,6 @@
       "tekst": "Verktøyet er en lokal nettside i analyserommet og har fått nytt utseende, med større skrift, tydeligere inndeling og fargemarkering av opplysninger som bør påvirke antibiotikavalget. Første behandling vurderes to ganger for hvert forløp: først uten fokusdiagnose, mot anbefalingen for sepsis med ukjent fokus, og deretter med diagnosen, mot kapitlet for organsystemet. Så vises hele forløpet med mikrobe og resistens. Planen er at flest mulig forløp vurderes av to uavhengige vurderere. Fordelingen av forløp mellom vurdererne gjenstår å bygge. Sykehus og datoer vises ikke."
     },
     {
-      "gruppe": "senere",
-      "tittel": "Protokoll versjon 2.0",
-      "hvem": "Prosjektleder",
-      "tekst": "Definisjonsbeslutningene skrives inn i protokollen, og endringen meldes til REK der det kreves."
-    },
-    {
       "gruppe": "pagar",
       "tittel": "Forløp der pasienten aldri får virkende behandling",
       "hvem": "Prosjektleder",
@@ -112,10 +106,10 @@
       "tekst": "Om pasienter som får optimal behandling, er friskere enn de andre, er en hypotese som skal testes, ikke noe vi antar. Gruppene sammenlignes på komorbiditet, NEWS2, septisk sjokk, antall diagnoser og liggetid før blodkulturen, og dødeligheten ses også blant dem som lever på dag 4. Dette er lagt inn i analyseverktøyet og leses når eksporten er gjennomgått."
     },
     {
-      "gruppe": "pagar",
+      "gruppe": "venter",
       "tittel": "Endringsmelding til REK og tilleggsuttrekk",
-      "hvem": "Prosjektleder",
-      "tekst": "Vi forbereder én samlet endringsmelding til REK om flere laboratorieprøver og opplysninger, blant annet CRP og prøvene som trengs for å regne SOFA-skår. Hva som skal med, er ikke avgjort. Uttrekket samkjøres i så fall med den nye dødsdatofilen i februar 2027."
+      "hvem": "REK og Helseplattformen",
+      "tekst": "Endringsmeldingen ble sendt 15. desember, sammen med protokoll versjon 2.1. Den gjelder blodprøver som CRP og prøvene som trengs for SOFA-skår, vitale målinger for hele oppholdet, prosedyrekoder, behandlingsbegrensning, andre mikrobiologiske prøver, smittestatus og om det er bestilt tilsyn. Innholdet i tilsyn hentes ikke. Helseplattformen tror det meste finnes strukturert. Variabellisten justeres når REK har svart, og uttrekket bestilles når finansieringen er avklart."
     },
     {
       "gruppe": "pagar",
@@ -143,6 +137,19 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-15",
+      "tittel": "Endringsmelding sendt, og så er det juleferie",
+      "merke": "Godkjenninger",
+      "tekst": [
+        "I dag ble endringsmeldingen sendt til REK. Arbeidet de siste ukene har vist hva vi mangler for å forklare det vi ser, og ikke bare beskrive det. Vi ber derfor om å få hente noen flere opplysninger: blodprøver som CRP og prøvene som trengs for å regne SOFA-skår, vitale målinger for hele oppholdet, prosedyrekoder, behandlingsbegrensning, andre mikrobiologiske prøver og smittestatus. Vi ber også om opplysning om at tilsyn er bestilt, og når. Innholdet i tilsynene hentes ikke.",
+        "Sammen med meldingen sendte vi protokoll versjon 2.1. Den bygger på versjon 2.0 og har med definisjonsbeslutningene fra desember: hva som regnes som ekte bakteriemi, septisk sjokk etter Sepsis-3, regelen for infeksjon i flere organsystemer, merkingen av hva som bygger på retningslinjen og hva som er skjønn, DOOR som samlet utfallsmål, analysen av regimeskifter og den kliniske valideringen med to vurderinger per forløp.",
+        "En avgrensning ble gjort underveis. Funn i andre dyrkninger, som urin og sår, skal bare brukes beskrivende. Infeksjonsfokus fastsettes fortsatt fra diagnosekodene. Gevinsten ved å bygge dyrkningene inn i reglene er liten, og modellen skal ikke bli mer innviklet enn den må.",
+        "Helseplattformen har svart at det meste trolig finnes strukturert. Variabellisten justeres sammen med dem når REK har godkjent endringen. Helsedatasenteret er orientert, og finansieringen av tilleggsuttrekket avklares over nyttår.",
+        "Tidsplanen ser slik ut: svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april, og publisering tidlig høsten 2027.",
+        "Prosjektet tar nå juleferie. Takk til alle som har bidratt i høst. Til dere som har fått skrivet om studien: meld interesse innen 20. desember, og send innspill innen 8. januar. God jul!"
+      ]
+    },
     {
       "dato": "2026-12-14",
       "tittel": "Mange skifter av antibiotika: årsak eller varsel?",
