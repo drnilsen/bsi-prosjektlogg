@@ -1,6 +1,6 @@
 {
-  "oppdatert": "2026-12-15T11:50",
-  "melding": "Endringsmelding og ny protokoll er sendt til REK. Prosjektet tar juleferie og fortsetter i januar.",
+  "oppdatert": "2026-12-16T20:25",
+  "melding": "Analysene skal legges så tett som mulig opp til kjente studier, slik at tallene kan sammenlignes direkte. Prosjektet er ellers på juleferie.",
   "status": "Endringsmeldingen er sendt til REK sammen med protokoll versjon 2.1, som har med definisjonsbeslutningene fra desember. Den gjelder flere laboratorieprøver og opplysninger til et tilleggsuttrekk på nyåret. Helseplattformen tror det meste finnes strukturert, og variabellisten justeres når REK har svart. Planen er svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april og publisering tidlig høsten 2027. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Prosjektet tar nå juleferie. Ingen resultater legges ut her.",
   "faser": [
     {
@@ -118,6 +118,12 @@
       "tekst": "Et sekundært spørsmål i hovedartikkelen: henger unødig bredspektret behandling og mange skifter av antibiotikaregime sammen med dårligere utfall, eller er skiftene bare et tegn på et vanskelig forløp? Hvert skifte sorteres etter type, og analysen tar hensyn til hvor syk pasienten var døgnet før. Analysen er bygget og prøvd på syntetiske data. Definisjonene skal godkjennes før den kjøres på reelle data."
     },
     {
+      "gruppe": "senere",
+      "tittel": "Gjenskape kjente studier så tett som mulig",
+      "hvem": "Prosjektleder",
+      "tekst": "For at tallene våre skal kunne sammenlignes direkte med kjente studier av tid til virkende behandling, legges analysene opp så likt originalene som dataene tillater. Ved septisk sjokk betyr det tid regnet per time, og klokke både fra blodkulturen, fra første dose vasopressor og fra første lave blodtrykk. Definisjonene skal godkjennes før analysen bygges inn i neste pakke."
+    },
+    {
       "gruppe": "venter",
       "tittel": "Oppdaterte dødsdatoer",
       "hvem": "Helseplattformen",
@@ -137,6 +143,18 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-16",
+      "tittel": "Samme klokke som de andre",
+      "merke": "Analyse",
+      "tekst": [
+        "En kort oppdatering før jul. I morgen legges studien fram som internundervisning for medisinsk avdeling, og forberedelsene reiste et spørsmål om sammenlignbarhet.",
+        "De mest siterte studiene av tid til virkende behandling har regnet tiden på hver sin måte. Den kjente studien til Kumar og medarbeidere fra 2006 startet klokka da blodtrykket falt hos pasienter med septisk sjokk. Vi starter klokka når blodkulturen tas. Det gjør det vanskelig å sammenligne tallene direkte, og en forskjell i resultat kan like gjerne skyldes klokka som pasientene.",
+        "Vi har derfor bestemt at kjente studier skal gjenskapes så tett som dataene tillater. For pasienter med septisk sjokk regnes tiden til virkende behandling per time, og klokka startes på tre måter: fra blodkulturen, fra første dose vasopressor og fra første systoliske blodtrykk under 90. Slik kan vi se hvor mye valget av startpunkt betyr.",
+        "Til neste pakke er det også bestilt en justert sammenligning av pasienter som fikk antibiotika uten virkning, og en beskrivende oversikt over tarmbakteriene som kan utvikle resistens under behandling med cefalosporiner.",
+        "Alt dette er logget til neste kjøring i januar. Ingen resultater legges ut her."
+      ]
+    },
     {
       "dato": "2026-12-15",
       "tittel": "Endringsmelding sendt, og så er det juleferie",
