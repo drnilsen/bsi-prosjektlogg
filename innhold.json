@@ -1,6 +1,6 @@
 {
-  "oppdatert": "2026-12-16T20:25",
-  "melding": "Analysene skal legges så tett som mulig opp til kjente studier, slik at tallene kan sammenlignes direkte. Prosjektet er ellers på juleferie.",
+  "oppdatert": "2026-12-17T18:20",
+  "melding": "Vi har lest en mye sitert svensk studie nøye og vil gjenta analysen på to måter i neste kjøring. Prosjektet er ellers på juleferie.",
   "status": "Endringsmeldingen er sendt til REK sammen med protokoll versjon 2.1, som har med definisjonsbeslutningene fra desember. Den gjelder flere laboratorieprøver og opplysninger til et tilleggsuttrekk på nyåret. Helseplattformen tror det meste finnes strukturert, og variabellisten justeres når REK har svart. Planen er svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april og publisering tidlig høsten 2027. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Prosjektet tar nå juleferie. Ingen resultater legges ut her.",
   "faser": [
     {
@@ -121,7 +121,7 @@
       "gruppe": "senere",
       "tittel": "Gjenskape kjente studier så tett som mulig",
       "hvem": "Prosjektleder",
-      "tekst": "For at tallene våre skal kunne sammenlignes direkte med kjente studier av tid til virkende behandling, legges analysene opp så likt originalene som dataene tillater. Ved septisk sjokk betyr det tid regnet per time, og klokke både fra blodkulturen, fra første dose vasopressor og fra første lave blodtrykk. Definisjonene skal godkjennes før analysen bygges inn i neste pakke."
+      "tekst": "For at tallene våre skal kunne sammenlignes direkte med kjente studier av tid til virkende behandling, legges analysene opp så likt originalene som dataene tillater. Ved septisk sjokk betyr det tid regnet per time, og klokke både fra blodkulturen, fra første dose vasopressor og fra første lave blodtrykk. Sammenligningen ved faste tidspunkter etter blodkulturen kjøres både med og uten pasientene som dør før de har fått virkende behandling. Definisjonene skal godkjennes før analysene bygges inn i neste pakke."
     },
     {
       "gruppe": "venter",
@@ -143,6 +143,18 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-17",
+      "tittel": "Hvem bærer sammenhengen?",
+      "merke": "Metode",
+      "tekst": [
+        "I dag har vi lest en av de mest siterte studiene på feltet på nytt, linje for linje. Den er fra Karolinska og ble publisert i Clinical Infectious Diseases i 2023. Hovedfunnet er at pasienter som ikke har fått virkende behandling tolv timer etter blodkulturen, har høyere dødelighet. Studien er stor og grundig, og den er den nærmeste malen for vår egen.",
+        "Gjennomgangen reiste likevel spørsmål om hvor robust funnet er. Det viktigste gjelder pasientene som dør før de rekker å få virkende behandling. De havner i gruppen uten virkende behandling ved hvert tidspunkt, og etter de publiserte tallene ser de ut til å bety mye for resultatet. Noen av dem kan ha hatt en avgjørelse om å begrense behandlingen. Da er det sykdommen som bestemmer behandlingen, og ikke omvendt.",
+        "Studien viser også selv et motsatt resultat ved én time, noe forfatterne tolker som at de sykeste behandles raskest og at justeringen ikke fanger det fullt ut. Det samme forbeholdet kan gjelde funnet ved tolv timer. Registerstudier som vår har de samme svakhetene, så dette er like mye en påminnelse til oss selv.",
+        "Konsekvensen er praktisk. Når vi gjentar analysen i våre data, gjør vi det på to måter: med og uten pasientene som dør før de har fått virkende behandling. Slik ser vi om en sammenheng står seg, eller om den hviler på en liten gruppe der årsaksretningen er uklar. Tilleggsuttrekket vi har bedt REK om, med opplysninger om behandlingsbegrensning, er viktig av samme grunn.",
+        "Analysen er bestilt til neste pakke i januar. Ingen resultater legges ut her."
+      ]
+    },
     {
       "dato": "2026-12-16",
       "tittel": "Samme klokke som de andre",
