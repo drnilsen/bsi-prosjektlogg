@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-17T18:30",
-  "melding": "Vi har lest en mye sitert svensk studie nøye og vil gjenta analysen på to måter i neste kjøring. Prosjektet er ellers på juleferie.",
-  "status": "Endringsmeldingen er sendt til REK sammen med protokoll versjon 2.1, som har med definisjonsbeslutningene fra desember. Den gjelder flere laboratorieprøver og opplysninger til et tilleggsuttrekk på nyåret. Helseplattformen tror det meste finnes strukturert, og variabellisten justeres når REK har svart. Planen er svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april og publisering tidlig høsten 2027. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Prosjektet tar nå juleferie. Ingen resultater legges ut her.",
+  "oppdatert": "2026-12-18T15:30",
+  "melding": "Spørreundersøkelsen til mikrobiologene har fått et første utkast og skal etter planen sendes ut rett over nyttår. Prosjektet er ellers på juleferie.",
+  "status": "Endringsmeldingen er sendt til REK sammen med protokoll versjon 2.1, som har med definisjonsbeslutningene fra desember. Den gjelder flere laboratorieprøver og opplysninger til et tilleggsuttrekk på nyåret. Helseplattformen tror det meste finnes strukturert, og variabellisten justeres når REK har svart. Planen er svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april og publisering tidlig høsten 2027. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Spørreundersøkelsen til mikrobiologene om rådgivning ved positive blodkulturer skal etter planen sendes ut rett over nyttår. Prosjektet tar nå juleferie. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -115,13 +115,13 @@
       "gruppe": "pagar",
       "tittel": "Bredspektret behandling og mange skifter av regime",
       "hvem": "Prosjektleder",
-      "tekst": "Et sekundært spørsmål i hovedartikkelen: henger unødig bredspektret behandling og mange skifter av antibiotikaregime sammen med dårligere utfall, eller er skiftene bare et tegn på et vanskelig forløp? Hvert skifte sorteres etter type, og analysen tar hensyn til hvor syk pasienten var døgnet før. Analysen er bygget og prøvd på syntetiske data. Definisjonene skal godkjennes før den kjøres på reelle data."
+      "tekst": "Et sekundært spørsmål i hovedartikkelen: henger unødig bredspektret behandling og mange skifter av antibiotikaregime sammen med dårligere utfall, eller er skiftene bare et tegn på et vanskelig forløp? Hvert skifte sorteres etter type, og analysen tar hensyn til hvor syk pasienten var døgnet før. Analysen er bygget og prøvd på syntetiske data. Definisjonene er godkjent, og analysen kjøres på reelle data i neste pakke."
     },
     {
-      "gruppe": "senere",
+      "gruppe": "pagar",
       "tittel": "Gjenskape kjente studier så tett som mulig",
       "hvem": "Prosjektleder",
-      "tekst": "For at tallene våre skal kunne sammenlignes direkte med kjente studier av tid til virkende behandling, legges analysene opp så likt originalene som dataene tillater. Ved septisk sjokk betyr det tid regnet per time, og klokke både fra blodkulturen, fra første dose vasopressor og fra første lave blodtrykk. Sammenligningen ved faste tidspunkter etter blodkulturen kjøres både med og uten pasientene som dør før de har fått virkende behandling. Denne delen er bygget og prøvd på syntetiske data. Definisjonene skal godkjennes før analysene bygges inn i neste pakke."
+      "tekst": "For at tallene våre skal kunne sammenlignes direkte med kjente studier av tid til virkende behandling, legges analysene opp så likt originalene som dataene tillater. Ved septisk sjokk betyr det tid regnet per time, og klokke både fra blodkulturen, fra første dose vasopressor og fra første lave blodtrykk. Sammenligningen ved faste tidspunkter etter blodkulturen kjøres både med og uten pasientene som dør før de har fått virkende behandling. Denne delen er bygget og prøvd på syntetiske data. Sjokk som oppstår senere i oppholdet, telles med, og en egen analyse ser på når sjokket kommer hos pasienter som ennå ikke har fått virkende behandling. Definisjonene er godkjent, og analysene kjøres på reelle data i neste pakke."
     },
     {
       "gruppe": "venter",
@@ -136,13 +136,24 @@
       "tekst": "Helse Møre og Romsdal og Helse Nord-Trøndelag har publisert informasjonen på sine nettsider. St. Olavs hospital gjenstår."
     },
     {
-      "gruppe": "senere",
+      "gruppe": "pagar",
       "tittel": "Spørreundersøkelse om rådgivning ved positive blodkulturer",
       "hvem": "Prosjektleder",
-      "tekst": "En kort spørreundersøkelse i KoboToolbox til alle mikrobiologer og alle infeksjonsmedisinere i regionen. Den kartlegger hvor grundig det gis råd ved positive blodkulturer, om rådene følges opp når resistensbestemmelsen er ferdig, og hvordan infeksjonsmedisinerne involveres i vanskelige tilfeller."
+      "tekst": "En spørreundersøkelse til alle legene ved de mikrobiologiske avdelingene i regionen, der hver enkelt svarer for seg selv. Den kartlegger hvor ofte og hvor grundig det gis råd ved positive blodkulturer, hva rådene handler om, hvilken kanal som brukes, om rådene følges opp når resistensbestemmelsen er ferdig, og samarbeidet med infeksjonsmedisinerne. Et første utkast er klart. Målet er å sende den ut rett over nyttår."
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-18",
+      "tittel": "Det laboratoriet sier, og det mikrobiologen gjør",
+      "merke": "Kartlegging",
+      "tekst": [
+        "Hovedspørsmålet i studien er om forskjeller i utfall kan knyttes til hvordan diagnostikken og infeksjonshåndteringen er organisert. Da må vi vite hvordan rådgivningen fra laboratoriene faktisk foregår. Den første kartleggingen i sommer ga ett svar per laboratorium, og på spørsmål om laboratoriet driver aktiv rådgivning ble svarene nesten like. Et ja eller nei på vegne av en hel avdeling skiller for dårlig.",
+        "I dag har vi derfor laget et utkast til en ny spørreundersøkelse. Den går til alle legene ved de mikrobiologiske avdelingene i regionen, og hver enkelt svarer for seg selv. Spørsmålene er graderte: hvor ofte ringer du ved en positiv blodkultur, hvor ofte leser du journalen før du gir råd, hva handler rådene om, og følger du opp når resistensbestemmelsen er ferdig? Vi spør også om kanalen, altså telefon, kommentar i prøvesvaret, sikker chat eller eget journalnotat, og om samarbeidet med infeksjonsmedisinerne. Til slutt kommer noen korte pasienteksempler der vi spør hva du selv ville gjort.",
+        "Utkastet har rundt førti spørsmål, og de fleste handler om blodkultur. Andre prøvematerialer spør vi om ett sted. Svarene er ikke anonyme, fordi vi trenger å vite hvilket laboratorium svaret kommer fra, og fordi miljøet uansett er lite. Resultatene rapporteres samlet. Undersøkelsen sendes ut av prosjektleder, og målet er at den går ut rett over nyttår. Før det skal utkastet leses nøye, eksemplene kvalitetssikres og skjemaet prøves på et par kolleger.",
+        "På analysesiden er definisjonene for de siste tilleggene godkjent: sorteringen av antibiotikaskifter etter type, og oppsettet for å gjenskape kjente studier av septisk sjokk. Det er også kommet én ny analyse. Den spør når sjokket kommer hos pasienter som ennå ikke har fått virkende behandling, målt fra faste tidspunkter etter blodkulturen. Sjokk som oppstår senere i oppholdet, telles nå med i sammenligningen med de kjente studiene. Alt er bygget og bare prøvd på syntetiske data, og det kjøres på reelle data først i neste pakke på nyåret. Ingen resultater legges ut her."
+      ]
+    },
     {
       "dato": "2026-12-17",
       "tittel": "Hvem bærer sammenhengen?",
