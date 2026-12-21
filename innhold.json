@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-18T15:30",
-  "melding": "Spørreundersøkelsen til mikrobiologene har fått et første utkast og skal etter planen sendes ut rett over nyttår. Prosjektet er ellers på juleferie.",
-  "status": "Endringsmeldingen er sendt til REK sammen med protokoll versjon 2.1, som har med definisjonsbeslutningene fra desember. Den gjelder flere laboratorieprøver og opplysninger til et tilleggsuttrekk på nyåret. Helseplattformen tror det meste finnes strukturert, og variabellisten justeres når REK har svart. Planen er svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april og publisering tidlig høsten 2027. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Spørreundersøkelsen til mikrobiologene om rådgivning ved positive blodkulturer skal etter planen sendes ut rett over nyttår. Prosjektet tar nå juleferie. Ingen resultater legges ut her.",
+  "oppdatert": "2026-12-21T15:00",
+  "melding": "Ny kategori for første behandling: et regime der et middel i anbefalingen mangler, er nå en egen gruppe. Valideringsverktøyet er klart som prøveversjon til superbrukerne.",
+  "status": "Endringsmeldingen er sendt til REK sammen med protokoll versjon 2.1, som har med definisjonsbeslutningene fra desember. Den gjelder flere laboratorieprøver og opplysninger til et tilleggsuttrekk på nyåret. Helseplattformen tror det meste finnes strukturert, og variabellisten justeres når REK har svart. Planen er svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april og publisering tidlig høsten 2027. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Første behandling har fått en ny kategori, ufullstendig regime, og valideringsverktøyet er klart som prøveversjon til superbrukerne. Spørreundersøkelsen til mikrobiologene om rådgivning ved positive blodkulturer skal etter planen sendes ut rett over nyttår. Prosjektet tar nå juleferie. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -55,7 +55,7 @@
       "gruppe": "bidra",
       "tittel": "Superbrukere til valideringsverktøyet",
       "hvem": "Infeksjonsmedisiner eller klinisk mikrobiolog",
-      "tekst": "Vi trenger to kolleger som vil være med på å utforme og prøve verktøyet før de øvrige vurdererne slipper til. Meld interesse innen 20. desember 2026. Vurdererne meldes inn til REK og får tilgang til analyserommet."
+      "tekst": "Vi trenger to kolleger som vil være med på å utforme og prøve verktøyet før de øvrige vurdererne slipper til. En prøveversjon med oppdiktede pasientforløp er klar og kan prøves på egen PC. Vurdererne meldes inn til REK og får tilgang til analyserommet."
     },
     {
       "gruppe": "bidra",
@@ -85,7 +85,7 @@
       "gruppe": "pagar",
       "tittel": "Verktøy for klinisk validering",
       "hvem": "Prosjektleder",
-      "tekst": "Verktøyet er en lokal nettside i analyserommet og har fått nytt utseende, med større skrift, tydeligere inndeling og fargemarkering av opplysninger som bør påvirke antibiotikavalget. Første behandling vurderes to ganger for hvert forløp: først uten fokusdiagnose, mot anbefalingen for sepsis med ukjent fokus, og deretter med diagnosen, mot kapitlet for organsystemet. Så vises hele forløpet med mikrobe og resistens. Planen er at flest mulig forløp vurderes av to uavhengige vurderere. Fordelingen av forløp mellom vurdererne gjenstår å bygge. Sykehus og datoer vises ikke."
+      "tekst": "Verktøyet er en lokal nettside i analyserommet. Første behandling vurderes i to atskilte deler for hvert forløp: først uten fokusdiagnose, mot anbefalingen for sepsis med ukjent fokus, og deretter med diagnosen, mot kapitlet for organsystemet. Ufullstendig regime er eget svaralternativ. Så vises hele forløpet med mikrobe og resistens. En prøveversjon med oppdiktede pasientforløp er klar til superbrukerne. Planen er at flest mulig forløp vurderes av to uavhengige vurderere. Fordelingen av forløp mellom vurdererne gjenstår å bygge. Sykehus og datoer vises ikke."
     },
     {
       "gruppe": "pagar",
@@ -143,6 +143,18 @@
     }
   ],
   "innlegg": [
+    {
+      "dato": "2026-12-21",
+      "tittel": "Ufullstendig regime blir en egen kategori",
+      "merke": "Beslutning",
+      "tekst": [
+        "Dagens viktigste beslutning gjelder vurderingen av første behandling. Retningslinjen anbefaler ofte en kombinasjon av midler. Hva gjør vi når pasienten får det ene midlet, men ikke det andre? Til nå har et slikt regime ligget i samme gruppe som behandling som ikke følger retningslinjen i det hele tatt. Det skjuler en forskjell som kan bety noe, både klinisk og for hvordan tallene leses.",
+        "Fra nå av er ufullstendig regime en egen kategori: et regime der et middel i anbefalingen mangler. Det teller fortsatt som ikke i tråd med retningslinjen, så hovedmålet endres ikke. Men andelen skal rapporteres for seg, og vurdererne i den kliniske valideringen får et eget svaralternativ for det.",
+        "To andre avklaringer hører sammen med denne. Anbefalingen for sepsis med mistenkt utgangspunkt i blodbane brukes ikke lenger når fokus er ukjent. Den gjelder bare der et kateter er det sannsynlige utgangspunktet. Med to mulige anbefalinger for samme pasient ble vurderingen vanskelig å tolke. Og regelen fra november står: hos alvorlig syke godtas regimet for sepsis med ukjent fokus som første behandling også når fokus er kjent.",
+        "Valideringsverktøyet er justert etter dette. Første behandling vurderes i to atskilte deler, først mot anbefalingen for ukjent fokus og så mot kapitlet for det kjente fokuset. De to svarene holdes fra hverandre og sammenlignes med regelmotorens tilsvarende delvurderinger etterpå. Verktøyet har også fått en egen startside med veiledning, referanseområder under måleverdiene og vilkårene for hvert regime skrevet ut. En prøveversjon med oppdiktede pasientforløp er klar til superbrukerne.",
+        "Til slutt har vi laget en enkel, beskrivende oversikt over bakteriearter med AmpC-betalaktamase i materialet. Den er overlevert som grunnlag for planleggingen av et eget prosjekt og følges ikke opp her. Ingen resultater legges ut her."
+      ]
+    },
     {
       "dato": "2026-12-18",
       "tittel": "Det laboratoriet sier, og det mikrobiologen gjør",
