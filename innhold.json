@@ -1,7 +1,7 @@
 {
-  "oppdatert": "2026-12-21T15:15",
-  "melding": "To nye kategorier for første behandling: regimer der et middel i anbefalingen mangler, og regimer med et ekstra middel. Valideringsverktøyet er klart som prøveversjon til superbrukerne.",
-  "status": "Endringsmeldingen er sendt til REK sammen med protokoll versjon 2.1, som har med definisjonsbeslutningene fra desember. Den gjelder flere laboratorieprøver og opplysninger til et tilleggsuttrekk på nyåret. Helseplattformen tror det meste finnes strukturert, og variabellisten justeres når REK har svart. Planen er svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april og publisering tidlig høsten 2027. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Første behandling har fått to nye kategorier, ufullstendig regime og regime med ekstra middel, og valideringsverktøyet er klart som prøveversjon til superbrukerne. Spørreundersøkelsen til mikrobiologene om rådgivning ved positive blodkulturer skal etter planen sendes ut rett over nyttår. Prosjektet tar nå juleferie. Ingen resultater legges ut her.",
+  "oppdatert": "2026-12-21T15:45",
+  "melding": "To nye kategorier for første behandling, og svar fra Helsedirektoratet om eldre utgaver av retningslinjen. Valideringsverktøyet er klart som prøveversjon til superbrukerne.",
+  "status": "Endringsmeldingen er sendt til REK sammen med protokoll versjon 2.1, som har med definisjonsbeslutningene fra desember. Den gjelder flere laboratorieprøver og opplysninger til et tilleggsuttrekk på nyåret. Helseplattformen tror det meste finnes strukturert, og variabellisten justeres når REK har svart. Planen er svar fra REK og nytt uttrekk i januar, ferdig studie i mars eller april og publisering tidlig høsten 2027. Skrivet er ute hos kollegene, med frist 20. desember for å melde interesse og 8. januar for innspill. Helsedirektoratet har sendt arbeidsdokumentene for eldre anbefalinger om endokarditt og sykehuservervet pneumoni, og fire anbefalinger kommer etter nyttår. Første behandling har fått to nye kategorier, ufullstendig regime og regime med ekstra middel, og valideringsverktøyet er klart som prøveversjon til superbrukerne. Spørreundersøkelsen til mikrobiologene om rådgivning ved positive blodkulturer skal etter planen sendes ut rett over nyttår. Prosjektet tar nå juleferie. Ingen resultater legges ut her.",
   "faser": [
     {
       "navn": "Godkjenninger",
@@ -16,7 +16,7 @@
     {
       "navn": "Definisjoner og regler",
       "status": "pagar",
-      "tekst": "Rangeringen av optimal behandling er merket som retningslinje eller skjønn; reglene er til faglig gjennomgang hos kollegene"
+      "tekst": "To nye kategorier for første behandling (ufullstendig regime og regime med ekstra middel); eldre anbefalinger om endokarditt og sykehuservervet pneumoni bygges inn; reglene er til faglig gjennomgang hos kollegene"
     },
     {
       "navn": "Analyseverktøy",
@@ -73,7 +73,7 @@
       "gruppe": "venter",
       "tittel": "Tidligere versjoner av retningslinjen",
       "hvem": "Helsedirektoratet",
-      "tekst": "Helsedirektoratet har sendt fagnettverkets arbeidsdokumenter for de tidligere utgavene, og reglene for pneumoni, KOLS-forverring, endokarditt, febril nøytropeni og meningitt er bygget på dem. Vi har spurt om sju anbefalinger som gjenstår, blant annet sykehuservervet pneumoni og protese- og implantatinfeksjon."
+      "tekst": "Helsedirektoratet har sendt fagnettverkets arbeidsdokumenter for de tidligere utgavene. Reglene for pneumoni, KOLS-forverring, endokarditt med ukjent mikrobe, febril nøytropeni og meningitt er bygget på dem. I desember kom også dokumentene for endokarditt per mikrobegruppe og sykehuservervet pneumoni, og de bygges nå inn. Fire anbefalinger gjenstår og ventes etter nyttår: gynekologisk sepsis, kolecystitt, protese- og implantatinfeksjon og sepsis med utgangspunkt i hud."
     },
     {
       "gruppe": "pagar",
@@ -152,7 +152,8 @@
         "Fra nå av er ufullstendig regime en egen kategori: et regime der et middel i anbefalingen mangler. Det teller fortsatt som ikke i tråd med retningslinjen, så hovedmålet endres ikke. Men andelen skal rapporteres for seg, og vurdererne i den kliniske valideringen får et eget svaralternativ for det.",
         "Senere på dagen kom speilbildet: regime med ekstra middel. Her har pasienten fått hele det anbefalte regimet, og i tillegg et middel som retningslinjen ikke åpner for. Også det er nå en egen kategori som fortsatt teller som ikke i tråd med retningslinjen. Tillegg som allerede er godkjent i regelsettet, gir ikke trekk. Mangler det et middel samtidig som det er lagt til et annet, regnes regimet som før som et regime som ikke står i retningslinjen.",
         "To andre avklaringer hører sammen med disse. Anbefalingen for sepsis med mistenkt utgangspunkt i blodbane brukes ikke lenger når fokus er ukjent. Den gjelder bare der et kateter er det sannsynlige utgangspunktet. Med to mulige anbefalinger for samme pasient ble vurderingen vanskelig å tolke. Og regelen fra november står: hos alvorlig syke godtas regimet for sepsis med ukjent fokus som første behandling også når fokus er kjent.",
-        "Valideringsverktøyet er justert etter dette. Første behandling vurderes i to atskilte deler, først mot anbefalingen for ukjent fokus og så mot kapitlet for det kjente fokuset. De to svarene holdes fra hverandre og sammenlignes med regelmotorens tilsvarende delvurderinger etterpå. Verktøyet har også fått en egen startside med veiledning, referanseområder under måleverdiene, tekst ved diagnosekodene og vilkårene for hvert regime og alternativ skrevet ut. En prøveversjon med oppdiktede pasientforløp er klar til superbrukerne.",
+        "Valideringsverktøyet er justert etter dette. Første behandling vurderes i to atskilte deler, først mot anbefalingen for ukjent fokus og så mot kapitlet for det kjente fokuset. De to svarene holdes fra hverandre og sammenlignes med regelmotorens tilsvarende delvurderinger etterpå. Verktøyet har også fått en egen startside med veiledning, referanseområder under måleverdiene, tekst ved diagnosekodene og vilkårene for hvert regime og alternativ skrevet ut. På siste steg vises det hvilket vilkår regelmotoren regnet som oppfylt, slik at vurdereren ser hvorfor de to er uenige. En prøveversjon med oppdiktede pasientforløp er klar til superbrukerne.",
+        "Sent på dagen kom svaret vi har ventet på fra Helsedirektoratet. Vi har fått fagnettverkets arbeidsdokumenter for de eldre anbefalingene om endokarditt for hver mikrobegruppe og om sykehuservervet pneumoni. Direktoratet bekrefter også at teksten om penicillinallergi sto uendret fra 2013 til 2024. Dermed kan behandlingen i de tidlige årene av studien vurderes mot det som faktisk var anbefalt da, og ikke mot dagens tekst. Reglene for disse periodene bygges nå inn i regelsettet. Fire smalere anbefalinger kommer etter nyttår.",
         "Til slutt har vi laget en enkel, beskrivende oversikt over bakteriearter med AmpC-betalaktamase i materialet. Den er overlevert som grunnlag for planleggingen av et eget prosjekt og følges ikke opp her. Ingen resultater legges ut her."
       ]
     },
